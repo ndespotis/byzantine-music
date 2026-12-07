@@ -8,8 +8,8 @@
   "pageHeight": 1122.5196850393702,
   "topMargin": 19.200000000000003,
   "bottomMargin": 19.200000000000003,
-  "leftMargin": 96,
-  "rightMargin": 96,
+  "leftMargin": 72,
+  "rightMargin": 72,
   "headerMargin": 0,
   "footerMargin": 48,
   "firstPageNumber": 1,
@@ -21,12 +21,12 @@
   "lyricsDefaultColor": "#000000",
   "lyricsDefaultStrokeWidth": 0,
   "lyricsVerticalOffset": -4.800000000000001,
-  "lyricsMinimumSpacing": 4.800000000000001,
+  "lyricsMinimumSpacing": 3,
   "lyricsMelismaCutoffWidth": 6.666666666666667,
   "neumeDefaultFontFamily": "Neanes",
   "neumeDefaultFontSize": 33.333333333333336,
   "neumeDefaultColor": "#000000",
-  "neumeDefaultSpacing": 2.88,
+  "neumeDefaultSpacing": 1.5,
   "neumeDefaultStrokeWidth": 0,
   "modeKeyDefaultColor": "#000000",
   "modeKeyDefaultStrokeWidth": 0,
@@ -59,7 +59,7 @@
   "tempoDefaultColor": "#000000",
   "tempoDefaultStrokeWidth": 0,
   "dropCapDefaultFontFamily": "Athonite",
-  "dropCapDefaultFontSize": 80,
+  "dropCapDefaultFontSize": 60,
   "dropCapDefaultFontWeight": "400",
   "dropCapDefaultFontStyle": "normal",
   "dropCapDefaultColor": "#FF0000",
@@ -259,1150 +259,6 @@
  "staff": {
   "elements": [
    {
-    "elementType": "TextBox",
-    "alignment": "center",
-    "color": "#FF0000",
-    "content": "Ἀπολυτίκια",
-    "contentBottom": "",
-    "contentLeft": "",
-    "contentCenter": "",
-    "contentRight": "",
-    "fontSize": 26.666666666666668,
-    "fontFamily": "GFS Didot",
-    "strokeWidth": 0,
-    "fontSubfamily": "Regular",
-    "height": 40,
-    "marginTop": 0,
-    "marginBottom": 0,
-    "id": 1
-   },
-   {
-    "elementType": "ModeKey",
-    "templateId": 200,
-    "alignment": "center",
-    "mode": 2,
-    "scale": "SoftChromatic",
-    "scaleNote": "Thi",
-    "martyria": "ModeSign.SoftChromatic2",
-    "note": "ModeSign.Thi",
-    "fthoraAboveNote": "SoftChromaticThi_Top",
-    "color": "#000000",
-    "fontSize": 26.666666666666668,
-    "strokeWidth": 0,
-    "height": 49,
-    "heightAdjustment": 0,
-    "marginTop": 0,
-    "marginBottom": 0,
-    "bpm": 120,
-    "useDefaultStyle": true,
-    "ambitusLowNote": "Pa",
-    "ambitusLowRootSign": "Alpha",
-    "ambitusHighNote": "Pa",
-    "ambitusHighRootSign": "Alpha",
-    "id": 2
-   },
-   {
-    "elementType": "DropCap",
-    "content": "Θ",
-    "fontFamily": "Athonite",
-    "fontSize": 80,
-    "fontSubfamily": "Regular",
-    "strokeWidth": 0,
-    "color": "#FF0000",
-    "useDefaultStyle": true,
-    "lineSpan": 1,
-    "id": 3
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "gorgonNeume": "Gorgon_Bottom",
-    "lyrics": "ε",
-    "id": 4
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Oligon",
-    "timeNeume": "Dipli",
-    "measureBarLeft": "MeasureBarTopAbove",
-    "ison": "Ison.Thi",
-    "lyrics": "ο",
-    "id": 5
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "lyrics": "ο",
-    "id": 6
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "gorgonNeume": "Gorgon_Top",
-    "lyrics": "ος",
-    "id": 7
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "lyrics": "Κυ",
-    "id": 8
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "KentemataPlusOligon",
-    "lyrics": "υ",
-    "id": 9
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "measureBarLeft": "MeasureBarTopAbove",
-    "measureNumber": "Three",
-    "lyrics": "ρι",
-    "id": 10
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "lyrics": "ος",
-    "id": 11
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "measureBarLeft": "MeasureBarRight",
-    "lyrics": "και",
-    "id": 12
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "lyrics": "ε",
-    "id": 13
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Oligon",
-    "lyrics": "πε",
-    "id": 14
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Oligon",
-    "lyrics": "φα",
-    "id": 15
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "lyrics": "νεν",
-    "id": 16
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "lyrics": "η",
-    "id": 17
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "PetastiWithIson",
-    "lyrics": "μιν",
-    "id": 18
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "RunningElaphron",
-    "lyrics": "ευ",
-    "id": 19
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Oligon",
-    "lyrics": "λο",
-    "id": 20
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Oligon",
-    "lyrics": "γη",
-    "id": 21
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Oligon",
-    "vocalExpressionNeume": "Psifiston",
-    "lyrics": "με",
-    "id": 22
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "lyrics": "νος",
-    "id": 23
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "lyrics": "ο",
-    "id": 24
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "lyrics": "ερ",
-    "id": 25
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "OligonPlusIsonPlusKentemata",
-    "gorgonNeume": "GorgonDottedLeft",
-    "measureBarLeft": "MeasureBarRight",
-    "lyrics": "χο",
-    "id": 26
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "measureNumber": "Three",
-    "lyrics": "ο",
-    "id": 27
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "measureBarRight": "MeasureBarRight",
-    "lyrics": "με",
-    "id": 28
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "timeNeume": "Klasma_Top",
-    "measureBarLeft": "MeasureBarRight",
-    "lyrics": "νος",
-    "id": 29
-   },
-   {
-    "elementType": "Martyria",
-    "auto": true,
-    "note": "Pa",
-    "rootSign": "Alpha",
-    "scale": "Diatonic",
-    "id": 30
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "ison": "Ison.Unison",
-    "lyrics": "εν",
-    "id": 31
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "lyrics": "ο",
-    "id": 32
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "PetastiPlusOligon",
-    "lyrics": "νο",
-    "id": 33
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "lyrics": "μα",
-    "id": 34
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "lyrics": "τι",
-    "id": 35
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "lyrics": "Κυ",
-    "id": 36
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Elaphron",
-    "lyrics": "ρι",
-    "id": 37
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "KentemataPlusOligon",
-    "lyrics": "ι",
-    "id": 38
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Oligon",
-    "vocalExpressionNeume": "Antikenoma",
-    "lyrics": "ι",
-    "id": 39
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "koronis": true,
-    "timeNeume": "Klasma_Top",
-    "lyrics": "ου",
-    "id": 40
-   },
-   {
-    "elementType": "Martyria",
-    "auto": true,
-    "note": "Pa",
-    "rootSign": "Alpha",
-    "scale": "Diatonic",
-    "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
-    "id": 41
-   },
-   {
-    "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Στίχ. α΄.</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\"> Ἐξομολογεῖσθε τῷ Κυρίῳ, ὅτι ἀγαθός, ὅτι εἰς τὸν αἰῶνα</span></span></p>",
-    "contentBottom": "",
-    "contentLeft": "",
-    "contentRight": "",
-    "contentCenter": "",
-    "modeChangePhysicalNote": "Pa",
-    "modeChangeScale": "Diatonic",
-    "modeChangeBpm": 120,
-    "height": 72,
-    "marginTop": 0,
-    "marginBottom": 0,
-    "id": 42
-   },
-   {
-    "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">τὸ ἔλεος αὐτοῦ.</span></span></p>",
-    "contentBottom": "",
-    "contentLeft": "",
-    "contentRight": "",
-    "contentCenter": "",
-    "modeChangePhysicalNote": "Pa",
-    "modeChangeScale": "Diatonic",
-    "modeChangeBpm": 120,
-    "height": 38,
-    "marginTop": 0,
-    "marginBottom": 0,
-    "id": 43
-   },
-   {
-    "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Στίχ. β΄.</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\"> Πάντα τὰ ἔθνη ἐκύκλωσάν με, καὶ τῷ ὀνόματι Κυρίου</span></span></p>",
-    "contentBottom": "",
-    "contentLeft": "",
-    "contentRight": "",
-    "contentCenter": "",
-    "modeChangePhysicalNote": "Pa",
-    "modeChangeScale": "Diatonic",
-    "modeChangeBpm": 120,
-    "height": 38,
-    "marginTop": 0,
-    "marginBottom": 0,
-    "id": 44
-   },
-   {
-    "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ἠμυνάμην αὐτούς.</span></span></p>",
-    "contentBottom": "",
-    "contentLeft": "",
-    "contentRight": "",
-    "contentCenter": "",
-    "modeChangePhysicalNote": "Pa",
-    "modeChangeScale": "Diatonic",
-    "modeChangeBpm": 120,
-    "height": 38,
-    "marginTop": 0,
-    "marginBottom": 0,
-    "id": 45
-   },
-   {
-    "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Στίχ. γ΄.</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\"> Παρὰ Κυρίου ἐγένετο αὕτη, καὶ ἔστι θαυμαστὴ ἐν ὀ-</span></span></p>",
-    "contentBottom": "",
-    "contentLeft": "",
-    "contentRight": "",
-    "contentCenter": "",
-    "modeChangePhysicalNote": "Pa",
-    "modeChangeScale": "Diatonic",
-    "modeChangeBpm": 120,
-    "height": 38,
-    "marginTop": 0,
-    "marginBottom": 0,
-    "id": 46
-   },
-   {
-    "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">φθαλμοῖς ἡμῶν.</span></span></p>",
-    "contentBottom": "",
-    "contentLeft": "",
-    "contentRight": "",
-    "contentCenter": "",
-    "modeChangePhysicalNote": "Pa",
-    "modeChangeScale": "Diatonic",
-    "modeChangeBpm": 120,
-    "height": 38,
-    "marginTop": 0,
-    "marginBottom": 0,
-    "id": 47
-   },
-   {
-    "elementType": "DropCap",
-    "content": "Ο",
-    "fontFamily": "Athonite",
-    "fontSize": 80,
-    "fontSubfamily": "Regular",
-    "strokeWidth": 0,
-    "color": "#FF0000",
-    "useDefaultStyle": true,
-    "lineSpan": 1,
-    "id": 48
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "timeNeume": "Klasma_Top",
-    "ison": "Ison.Thi",
-    "lyrics": "",
-    "isMelisma": true,
-    "isMelismaStart": false,
-    "id": 49
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Oligon",
-    "vocalExpressionNeume": "Antikenoma",
-    "measureNumber": "Three",
-    "lyrics": "ο",
-    "id": 50
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "measureBarLeft": "MeasureBarRight",
-    "lyrics": "τε",
-    "id": 51
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "lyrics": "κα",
-    "id": 52
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Elaphron",
-    "lyrics": "τη",
-    "id": 53
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "KentemataPlusOligon",
-    "lyrics": "ηλ",
-    "id": 54
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "lyrics": "θες",
-    "id": 55
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "lyrics": "προς",
-    "id": 56
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "lyrics": "τον",
-    "id": 57
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Petasti",
-    "timeNeume": "Klasma_Bottom",
-    "measureBarLeft": "MeasureBarRight",
-    "ison": "Ison.Ga",
-    "lyrics": "θα",
-    "id": 58
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "measureNumber": "Three",
-    "lyrics": "να",
-    "id": 59
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "measureBarLeft": "MeasureBarRight",
-    "lyrics": "τον",
-    "id": 60
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "VareiaDotted",
-    "id": 61
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "ison": "Ison.Unison",
-    "lyrics": "η",
-    "id": 62
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "lyrics": "ζω",
-    "id": 63
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "PetastiPlusOligon",
-    "measureBarLeft": "MeasureBarRight",
-    "lyrics": "η",
-    "id": 64
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "measureNumber": "Three",
-    "lyrics": "η",
-    "id": 65
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "lyrics": "α",
-    "id": 66
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Elaphron",
-    "measureBarLeft": "MeasureBarRight",
-    "lyrics": "θα",
-    "id": 67
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "KentemataPlusOligon",
-    "gorgonNeume": "Gorgon_Top",
-    "measureNumber": "Three",
-    "lyrics": "α",
-    "id": 68
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "ison": "Ison.Thi",
-    "lyrics": "να",
-    "id": 69
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "timeNeume": "Klasma_Top",
-    "measureBarLeft": "MeasureBarRight",
-    "lyrics": "τος",
-    "id": 70
-   },
-   {
-    "elementType": "Martyria",
-    "auto": true,
-    "note": "Pa",
-    "rootSign": "Alpha",
-    "scale": "Diatonic",
-    "id": 71
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Oligon",
-    "measureBarLeft": "MeasureBarTopAbove",
-    "lyrics": "το",
-    "id": 72
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "measureNumber": "Three",
-    "lyrics": "τε",
-    "id": 73
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "measureBarRight": "MeasureBarRight",
-    "lyrics": "τον",
-    "id": 74
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Oligon",
-    "measureBarLeft": "MeasureBarRight",
-    "lyrics": "Α",
-    "id": 75
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "measureNumber": "Three",
-    "lyrics": "δην",
-    "id": 76
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "lyrics": "ε",
-    "id": 77
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "OligonPlusKentimaBelow",
-    "vocalExpressionNeume": "Psifiston",
-    "measureBarLeft": "MeasureBarRight",
-    "lyrics": "νε",
-    "id": 78
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "measureNumber": "Three",
-    "lyrics": "ε",
-    "id": 79
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "lyrics": "κρω",
-    "id": 80
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "measureBarLeft": "MeasureBarRight",
-    "lyrics": "σας",
-    "id": 81
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "VareiaDotted",
-    "measureNumber": "Three",
-    "id": 82
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Elaphron",
-    "ison": "Ison.Vou",
-    "lyrics": "τη",
-    "id": 83
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Oligon",
-    "measureBarLeft": "MeasureBarRight",
-    "lyrics": "α",
-    "id": 84
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Oligon",
-    "lyrics": "στρα",
-    "id": 85
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "OligonPlusKentimaBelow",
-    "vocalExpressionNeume": "Psifiston",
-    "measureBarLeft": "MeasureBarRight",
-    "lyrics": "πη",
-    "id": 86
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "measureNumber": "Three",
-    "lyrics": "της",
-    "id": 87
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "measureBarRight": "MeasureBarRight",
-    "lyrics": "Θε",
-    "id": 88
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Oligon",
-    "vocalExpressionNeume": "Psifiston",
-    "measureBarLeft": "MeasureBarRight",
-    "lyrics": "ο",
-    "id": 89
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "measureNumber": "Three",
-    "lyrics": "ο",
-    "id": 90
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "lyrics": "τη",
-    "id": 91
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "measureBarLeft": "MeasureBarRight",
-    "lyrics": "τος",
-    "id": 92
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "VareiaDotted",
-    "id": 93
-   },
-   {
-    "elementType": "Martyria",
-    "auto": true,
-    "note": "Pa",
-    "rootSign": "Alpha",
-    "scale": "Diatonic",
-    "id": 94
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "OligonPlusHypsiliRight",
-    "vocalExpressionNeume": "Psifiston",
-    "ison": "Ison.Thi",
-    "lyrics": "ο",
-    "id": 95
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "lyrics": "τε",
-    "id": 96
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "timeNeume": "Klasma_Top",
-    "lyrics": "δε",
-    "id": 97
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "PetastiPlusApostrophos",
-    "ison": "Ison.Unison",
-    "lyrics": "και",
-    "id": 98
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "RunningElaphron",
-    "lyrics": "τους",
-    "id": 99
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Oligon",
-    "lyrics": "τε",
-    "id": 100
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Oligon",
-    "lyrics": "θνε",
-    "id": 101
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "PetastiPlusOligon",
-    "measureBarLeft": "MeasureBarRight",
-    "lyrics": "ω",
-    "id": 102
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "measureNumber": "Three",
-    "lyrics": "τας",
-    "id": 103
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "ison": "Ison.Thi",
-    "lyrics": "εκ",
-    "id": 104
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "measureBarLeft": "MeasureBarRight",
-    "lyrics": "των",
-    "id": 105
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "lyrics": "κα",
-    "id": 106
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "lyrics": "τα",
-    "id": 107
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "lyrics": "χθο",
-    "id": 108
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Oligon",
-    "measureBarLeft": "MeasureBarRight",
-    "lyrics": "νι",
-    "id": 109
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "measureNumber": "Three",
-    "lyrics": "ων",
-    "id": 110
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "RunningElaphron",
-    "lyrics": "α",
-    "id": 111
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "measureBarLeft": "MeasureBarRight",
-    "lyrics": "νε",
-    "id": 112
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "KentemataPlusOligon",
-    "gorgonNeume": "Gorgon_Top",
-    "measureNumber": "Three",
-    "lyrics": "ε",
-    "id": 113
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "measureBarRight": "MeasureBarRight",
-    "lyrics": "στη",
-    "id": 114
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "measureBarLeft": "MeasureBarRight",
-    "lyrics": "σας",
-    "id": 115
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "VareiaDotted",
-    "id": 116
-   },
-   {
-    "elementType": "Martyria",
-    "auto": true,
-    "note": "Pa",
-    "rootSign": "Alpha",
-    "scale": "Diatonic",
-    "id": 117
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Oligon",
-    "lyrics": "πα",
-    "id": 118
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Oligon",
-    "lyrics": "σαι",
-    "id": 119
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "lyrics": "αι",
-    "id": 120
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "lyrics": "δυ",
-    "id": 121
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "PetastiWithIson",
-    "lyrics": "να",
-    "id": 122
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "lyrics": "μεις",
-    "id": 123
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "lyrics": "των",
-    "id": 124
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "RunningElaphron",
-    "lyrics": "ε",
-    "id": 125
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Oligon",
-    "lyrics": "που",
-    "id": 126
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Oligon",
-    "measureBarRight": "MeasureBarRight",
-    "lyrics": "ρα",
-    "id": 127
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "OligonPlusKentimaBelow",
-    "vocalExpressionNeume": "Psifiston",
-    "measureBarLeft": "MeasureBarRight",
-    "ison": "Ison.Vou",
-    "lyrics": "νι",
-    "id": 128
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "measureNumber": "Three",
-    "lyrics": "ων",
-    "id": 129
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "lyrics": "ε",
-    "id": 130
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Oligon",
-    "vocalExpressionNeume": "Psifiston",
-    "measureBarLeft": "MeasureBarRight",
-    "lyrics": "κρα",
-    "id": 131
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "measureNumber": "Three",
-    "lyrics": "αυ",
-    "id": 132
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "lyrics": "γα",
-    "id": 133
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "measureBarLeft": "MeasureBarRight",
-    "lyrics": "ζον",
-    "id": 134
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "VareiaDotted",
-    "id": 135
-   },
-   {
-    "elementType": "Martyria",
-    "auto": true,
-    "note": "Pa",
-    "rootSign": "Alpha",
-    "scale": "Diatonic",
-    "id": 136
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "ison": "Ison.Unison",
-    "lyrics": "Ζω",
-    "id": 137
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "lyrics": "ο",
-    "id": 138
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Oligon",
-    "measureBarLeft": "MeasureBarRight",
-    "lyrics": "δο",
-    "id": 139
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "measureNumber": "Three",
-    "lyrics": "τα",
-    "id": 140
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "measureBarRight": "MeasureBarRight",
-    "lyrics": "Χρι",
-    "id": 141
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "OligonPlusKentimaBelow",
-    "vocalExpressionNeume": "Psifiston",
-    "measureBarLeft": "MeasureBarRight",
-    "lyrics": "στε",
-    "id": 142
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "measureNumber": "Three",
-    "lyrics": "ο",
-    "id": 143
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Apostrophos",
-    "lyrics": "Θε",
-    "id": 144
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Oligon",
-    "measureBarLeft": "MeasureBarRight",
-    "lyrics": "ος",
-    "id": 145
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "measureNumber": "Three",
-    "lyrics": "η",
-    "id": 146
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Ison",
-    "lyrics": "μων",
-    "id": 147
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Elaphron",
-    "measureBarLeft": "MeasureBarRight",
-    "lyrics": "δο",
-    "id": 148
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "KentemataPlusOligon",
-    "lyrics": "ο",
-    "id": 149
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Oligon",
-    "measureBarLeft": "MeasureBarTopAbove",
-    "measureNumber": "Three",
-    "lyrics": "ο",
-    "id": 150
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Elaphron",
-    "lyrics": "ξα",
-    "id": 151
-   },
-   {
-    "elementType": "Note",
-    "quantitativeNeume": "Oligon",
-    "koronis": true,
-    "timeNeume": "Klasma_Top",
-    "measureBarLeft": "MeasureBarRight",
-    "lyrics": "σοι",
-    "id": 152
-   },
-   {
-    "elementType": "Martyria",
-    "auto": true,
-    "note": "Pa",
-    "rootSign": "Alpha",
-    "scale": "Diatonic",
-    "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
-    "id": 153
-   },
-   {
-    "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα Πατρί...,</span></span><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\"> τοῦ Ἁγίου.</span></span></p>",
-    "contentBottom": "",
-    "contentLeft": "",
-    "contentRight": "",
-    "contentCenter": "",
-    "modeChangePhysicalNote": "Pa",
-    "modeChangeScale": "Diatonic",
-    "modeChangeBpm": 120,
-    "height": 38,
-    "marginTop": 0,
-    "marginBottom": 0,
-    "id": 154
-   },
-   {
     "elementType": "ModeKey",
     "templateId": 400,
     "alignment": "center",
@@ -1425,7 +281,7 @@
     "ambitusLowRootSign": "Alpha",
     "ambitusHighNote": "Pa",
     "ambitusHighRootSign": "Alpha",
-    "id": 155
+    "id": 1
    },
    {
     "elementType": "DropCap",
@@ -1437,13 +293,13 @@
     "color": "#FF0000",
     "useDefaultStyle": true,
     "lineSpan": 1,
-    "id": 156
+    "id": 2
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Elaphron",
     "lyrics": "α",
-    "id": 157
+    "id": 3
    },
    {
     "elementType": "Note",
@@ -1451,46 +307,46 @@
     "measureBarLeft": "MeasureBarRight",
     "ison": "Ison.Thi",
     "lyrics": "νο",
-    "id": 158
+    "id": 4
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "να",
-    "id": 159
+    "id": 5
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Petasti",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "πι",
-    "id": 160
+    "id": 6
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "measureNumber": "Three",
     "lyrics": "στε",
-    "id": 161
+    "id": 7
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "ως",
-    "id": 162
+    "id": 8
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "και",
-    "id": 163
+    "id": 9
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "lyrics": "ει",
-    "id": 164
+    "id": 10
    },
    {
     "elementType": "Note",
@@ -1499,40 +355,41 @@
     "measureBarLeft": "MeasureBarRight",
     "ison": "Ison.Vou",
     "lyrics": "κο",
-    "id": 165
+    "id": 11
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "measureNumber": "Three",
     "lyrics": "να",
-    "id": 166
+    "id": 12
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "πρα",
-    "id": 167
+    "id": 13
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "PetastiWithIson",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "ο",
-    "id": 168
+    "id": 14
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "τη",
-    "id": 169
+    "lineBreak": true,
+    "id": 15
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "timeNeume": "Klasma_Top",
     "lyrics": "τος",
-    "id": 170
+    "id": 16
    },
    {
     "elementType": "Martyria",
@@ -1540,20 +397,20 @@
     "note": "Pa",
     "rootSign": "Alpha",
     "scale": "Diatonic",
-    "id": 171
+    "id": 17
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "ison": "Ison.Unison",
     "lyrics": "εγ",
-    "id": 172
+    "id": 18
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "lyrics": "κρα",
-    "id": 173
+    "id": 19
    },
    {
     "elementType": "Note",
@@ -1561,78 +418,79 @@
     "measureBarLeft": "MeasureBarRight",
     "ison": "Ison.Thi",
     "lyrics": "τει",
-    "id": 174
+    "id": 20
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "measureNumber": "Four",
     "lyrics": "ας",
-    "id": 175
+    "id": 21
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "δι",
-    "id": 176
+    "id": 22
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Petasti",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "δα",
-    "id": 177
+    "id": 23
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "σκαλ",
-    "id": 178
+    "id": 24
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "ον",
-    "id": 179
+    "id": 25
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Elaphron",
     "lyrics": "α",
-    "id": 180
+    "id": 26
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "PetastiPlusKentimaAbove",
     "lyrics": "νε",
-    "id": 181
+    "id": 27
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "measureBarRight": "MeasureBarRight",
     "lyrics": "δει",
-    "id": 182
+    "lineBreak": true,
+    "id": 28
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "ξε",
-    "id": 183
+    "id": 29
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "measureNumber": "Three",
     "lyrics": "σε",
-    "id": 184
+    "id": 30
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "τη",
-    "id": 185
+    "id": 31
    },
    {
     "elementType": "Note",
@@ -1640,20 +498,20 @@
     "vocalExpressionNeume": "Psifiston",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "ποι",
-    "id": 186
+    "id": 32
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "measureNumber": "Three",
     "lyrics": "οι",
-    "id": 187
+    "id": 33
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "μνη",
-    "id": 188
+    "id": 34
    },
    {
     "elementType": "Note",
@@ -1661,12 +519,12 @@
     "timeNeume": "Klasma_Top",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "σου",
-    "id": 189
+    "id": 35
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Cross",
-    "id": 190
+    "id": 36
    },
    {
     "elementType": "Note",
@@ -1674,20 +532,20 @@
     "ison": "Ison.Vou",
     "measureNumber": "Three",
     "lyrics": "η",
-    "id": 191
+    "id": 37
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "των",
-    "id": 192
+    "id": 38
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "lyrics": "πρα",
-    "id": 193
+    "id": 39
    },
    {
     "elementType": "Note",
@@ -1695,41 +553,42 @@
     "vocalExpressionNeume": "Psifiston",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "γμα",
-    "id": 194
+    "id": 40
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "measureNumber": "Three",
     "lyrics": "των",
-    "id": 195
+    "id": 41
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "measureBarRight": "MeasureBarRight",
     "lyrics": "α",
-    "id": 196
+    "lineBreak": true,
+    "id": 42
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "PetastiWithIson",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "λη",
-    "id": 197
+    "id": 43
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "θει",
-    "id": 198
+    "id": 44
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "timeNeume": "Klasma_Top",
     "lyrics": "α",
-    "id": 199
+    "id": 45
    },
    {
     "elementType": "Martyria",
@@ -1737,68 +596,69 @@
     "note": "Pa",
     "rootSign": "Alpha",
     "scale": "Diatonic",
-    "id": 200
+    "id": 46
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "ison": "Ison.Unison",
     "lyrics": "δι",
-    "id": 201
+    "id": 47
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "α",
-    "id": 202
+    "id": 48
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "lyrics": "του",
-    "id": 203
+    "id": 49
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "το",
-    "id": 204
+    "id": 50
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "ε",
-    "id": 205
+    "id": 51
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "PetastiPlusOligon",
     "lyrics": "κτη",
-    "id": 206
+    "id": 52
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "σω",
-    "id": 207
+    "id": 53
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "τη",
-    "id": 208
+    "id": 54
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "τα",
-    "id": 209
+    "id": 55
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "πει",
-    "id": 210
+    "lineBreak": true,
+    "id": 56
    },
    {
     "elementType": "Note",
@@ -1806,43 +666,43 @@
     "fthora": "DiatonicThi_Top",
     "timeNeume": "Klasma_Bottom",
     "lyrics": "νω",
-    "id": 211
+    "id": 57
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "σει",
-    "id": 212
+    "id": 58
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "RunningElaphron",
     "lyrics": "τα",
-    "id": 213
+    "id": 59
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "lyrics": "υ",
-    "id": 214
+    "id": 60
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "lyrics": "ψη",
-    "id": 215
+    "id": 61
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "fthora": "SoftChromaticThi_Top",
     "lyrics": "λα",
-    "id": 216
+    "id": 62
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "VareiaDotted",
-    "id": 217
+    "id": 63
    },
    {
     "elementType": "Martyria",
@@ -1850,19 +710,19 @@
     "note": "Pa",
     "rootSign": "Alpha",
     "scale": "Diatonic",
-    "id": 218
+    "id": 64
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "τη",
-    "id": 219
+    "id": 65
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "lyrics": "πτω",
-    "id": 220
+    "id": 66
    },
    {
     "elementType": "Note",
@@ -1871,40 +731,41 @@
     "measureBarLeft": "MeasureBarRight",
     "ison": "Ison.Vou",
     "lyrics": "χει",
-    "id": 221
+    "id": 67
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "measureNumber": "Three",
     "lyrics": "α",
-    "id": 222
+    "id": 68
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "τα",
-    "id": 223
+    "id": 69
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "PetastiWithIson",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "πλου",
-    "id": 224
+    "lineBreak": true,
+    "id": 70
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "σι",
-    "id": 225
+    "id": 71
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "timeNeume": "Klasma_Top",
     "lyrics": "α",
-    "id": 226
+    "id": 72
    },
    {
     "elementType": "Martyria",
@@ -1912,32 +773,32 @@
     "note": "Pa",
     "rootSign": "Alpha",
     "scale": "Diatonic",
-    "id": 227
+    "id": 73
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "PetastiPlusHypsiliRight",
     "ison": "Ison.Thi",
     "lyrics": "πα",
-    "id": 228
+    "id": 74
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Elaphron",
     "lyrics": "τερ",
-    "id": 229
+    "id": 75
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "lyrics": "ι",
-    "id": 230
+    "id": 76
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "lyrics": "ε",
-    "id": 231
+    "id": 77
    },
    {
     "elementType": "Note",
@@ -1945,40 +806,40 @@
     "vocalExpressionNeume": "Psifiston",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "ραρ",
-    "id": 232
+    "id": 78
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "measureNumber": "Three",
     "lyrics": "χα",
-    "id": 233
+    "id": 79
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "Νι",
-    "id": 234
+    "id": 80
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "PetastiWithIson",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "κο",
-    "id": 235
+    "id": 81
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "λα",
-    "id": 236
+    "id": 82
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "timeNeume": "Klasma_Top",
     "lyrics": "ε",
-    "id": 237
+    "id": 83
    },
    {
     "elementType": "Martyria",
@@ -1986,32 +847,32 @@
     "note": "Pa",
     "rootSign": "Alpha",
     "scale": "Diatonic",
-    "alignRight": true,
-    "id": 238
+    "lineBreak": true,
+    "id": 84
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "lyrics": "πρε",
-    "id": 239
+    "id": 85
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "lyrics": "σβευ",
-    "id": 240
+    "id": 86
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "ε",
-    "id": 241
+    "id": 87
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "Χρι",
-    "id": 242
+    "id": 88
    },
    {
     "elementType": "Note",
@@ -2019,20 +880,20 @@
     "vocalExpressionNeume": "Psifiston",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "στω",
-    "id": 243
+    "id": 89
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "measureNumber": "Three",
     "lyrics": "τω",
-    "id": 244
+    "id": 90
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "RunningElaphron",
     "lyrics": "Θε",
-    "id": 245
+    "id": 91
    },
    {
     "elementType": "Note",
@@ -2040,12 +901,12 @@
     "timeNeume": "Klasma_Top",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "ω",
-    "id": 246
+    "id": 92
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Cross",
-    "id": 247
+    "id": 93
    },
    {
     "elementType": "Note",
@@ -2053,7 +914,7 @@
     "ison": "Ison.Ga",
     "measureNumber": "Three",
     "lyrics": "σω",
-    "id": 248
+    "id": 94
    },
    {
     "elementType": "Note",
@@ -2061,37 +922,38 @@
     "measureBarLeft": "MeasureBarRight",
     "ison": "Ison.Vou",
     "lyrics": "θη",
-    "id": 249
+    "id": 95
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "ναι",
-    "id": 250
+    "id": 96
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "τας",
-    "id": 251
+    "id": 97
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "ψυ",
-    "id": 252
+    "lineBreak": true,
+    "id": 98
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "PetastiWithIson",
     "lyrics": "χας",
-    "id": 253
+    "id": 99
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "η",
-    "id": 254
+    "id": 100
    },
    {
     "elementType": "Note",
@@ -2099,7 +961,7 @@
     "koronis": true,
     "timeNeume": "Klasma_Top",
     "lyrics": "μων",
-    "id": 255
+    "id": 101
    },
    {
     "elementType": "Martyria",
@@ -2108,9 +970,7 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
-    "id": 256
+    "id": 102
    },
    {
     "elementType": "RichTextBox",
@@ -2125,7 +985,7 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 257
+    "id": 103
    },
    {
     "elementType": "DropCap",
@@ -2137,26 +997,38 @@
     "color": "#FF0000",
     "useDefaultStyle": true,
     "lineSpan": 1,
-    "id": 258
+    "id": 104
+   },
+   {
+    "elementType": "Tempo",
+    "neume": "Quicker",
+    "bpm": 208,
+    "id": 105
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Elaphron",
     "ison": "Ison.Unison",
     "lyrics": "ο",
-    "id": 259
+    "id": 106
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "απ",
-    "id": 260
+    "id": 107
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "lyrics": "αι",
-    "id": 261
+    "id": 108
+   },
+   {
+    "elementType": "Tempo",
+    "neume": "Quick",
+    "bpm": 168,
+    "id": 109
    },
    {
     "elementType": "Note",
@@ -2164,65 +1036,66 @@
     "measureBarLeft": "MeasureBarTopAbove",
     "ison": "Ison.Thi",
     "lyrics": "ω",
-    "id": 262
+    "id": 110
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "measureNumber": "Three",
     "lyrics": "νος",
-    "id": 263
+    "id": 111
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "α",
-    "id": 264
+    "id": 112
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Petasti",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "πο",
-    "id": 265
+    "id": 113
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "measureNumber": "Three",
     "lyrics": "κρυ",
-    "id": 266
+    "id": 114
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "RunningElaphron",
     "lyrics": "φον",
-    "id": 267
+    "id": 115
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "και",
-    "id": 268
+    "id": 116
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "lyrics": "Αγ",
-    "id": 269
+    "lineBreak": true,
+    "id": 117
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Petasti",
     "lyrics": "γε",
-    "id": 270
+    "id": 118
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "λοις",
-    "id": 271
+    "id": 119
    },
    {
     "elementType": "Note",
@@ -2230,48 +1103,48 @@
     "vocalExpressionNeume": "Psifiston",
     "ison": "Ison.Vou",
     "lyrics": "α",
-    "id": 272
+    "id": 120
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "γνω",
-    "id": 273
+    "id": 121
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "στον",
-    "id": 274
+    "id": 122
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "μυ",
-    "id": 275
+    "id": 123
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "PetastiWithIson",
     "lyrics": "στη",
-    "id": 276
+    "id": 124
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "ρι",
-    "id": 277
+    "id": 125
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "ον",
-    "id": 278
+    "id": 126
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "VareiaDotted",
-    "id": 279
+    "id": 127
    },
    {
     "elementType": "Martyria",
@@ -2279,20 +1152,20 @@
     "note": "Pa",
     "rootSign": "Alpha",
     "scale": "Diatonic",
-    "id": 280
+    "id": 128
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "ison": "Ison.Unison",
     "lyrics": "δι",
-    "id": 281
+    "id": 129
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "lyrics": "α",
-    "id": 282
+    "id": 130
    },
    {
     "elementType": "Note",
@@ -2300,53 +1173,54 @@
     "measureBarLeft": "MeasureBarRight",
     "ison": "Ison.Thi",
     "lyrics": "σου",
-    "id": 283
+    "id": 131
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "measureNumber": "Three",
     "lyrics": "Θε",
-    "id": 284
+    "lineBreak": true,
+    "id": 132
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "ο",
-    "id": 285
+    "id": 133
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Petasti",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "το",
-    "id": 286
+    "id": 134
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "measureNumber": "Three",
     "lyrics": "κε",
-    "id": 287
+    "id": 135
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "RunningElaphron",
     "lyrics": "τοις",
-    "id": 288
+    "id": 136
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "ε",
-    "id": 289
+    "id": 137
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "lyrics": "πι",
-    "id": 290
+    "id": 138
    },
    {
     "elementType": "Note",
@@ -2355,46 +1229,47 @@
     "measureBarLeft": "MeasureBarRight",
     "ison": "Ison.Vou",
     "lyrics": "γης",
-    "id": 291
+    "id": 139
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "measureNumber": "Three",
     "lyrics": "πε",
-    "id": 292
+    "id": 140
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "φα",
-    "id": 293
+    "id": 141
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "PetastiWithIson",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "νε",
-    "id": 294
+    "id": 142
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "ρω",
-    "id": 295
+    "id": 143
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "ται",
-    "id": 296
+    "id": 144
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "VareiaDotted",
     "measureNumber": "Three",
-    "id": 297
+    "lineBreak": true,
+    "id": 145
    },
    {
     "elementType": "Martyria",
@@ -2402,60 +1277,60 @@
     "note": "Pa",
     "rootSign": "Alpha",
     "scale": "Diatonic",
-    "id": 298
+    "id": 146
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "ison": "Ison.Unison",
     "lyrics": "Θε",
-    "id": 299
+    "id": 147
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Petasti",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "ος",
-    "id": 300
+    "id": 148
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "εν",
-    "id": 301
+    "id": 149
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "ison": "Ison.Thi",
     "lyrics": "α",
-    "id": 302
+    "id": 150
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "lyrics": "συγ",
-    "id": 303
+    "id": 151
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Petasti",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "χυ",
-    "id": 304
+    "id": 152
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "measureNumber": "Three",
     "lyrics": "τω",
-    "id": 305
+    "id": 153
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "lyrics": "ε",
-    "id": 306
+    "id": 154
    },
    {
     "elementType": "Note",
@@ -2463,42 +1338,43 @@
     "timeNeume": "Klasma_Bottom",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "νω",
-    "id": 307
+    "id": 155
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "σει",
-    "id": 308
+    "id": 156
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "σαρ",
-    "id": 309
+    "id": 157
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "PetastiWithIson",
     "lyrics": "κου",
-    "id": 310
+    "id": 158
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "με",
-    "id": 311
+    "id": 159
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "νος",
-    "id": 312
+    "lineBreak": true,
+    "id": 160
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "VareiaDotted",
-    "id": 313
+    "id": 161
    },
    {
     "elementType": "Martyria",
@@ -2506,19 +1382,19 @@
     "note": "Pa",
     "rootSign": "Alpha",
     "scale": "Diatonic",
-    "id": 314
+    "id": 162
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "και",
-    "id": 315
+    "id": 163
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "lyrics": "Σταυ",
-    "id": 316
+    "id": 164
    },
    {
     "elementType": "Note",
@@ -2526,20 +1402,20 @@
     "vocalExpressionNeume": "Psifiston",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "ρον",
-    "id": 317
+    "id": 165
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "measureNumber": "Three",
     "lyrics": "ε",
-    "id": 318
+    "id": 166
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "κου",
-    "id": 319
+    "id": 167
    },
    {
     "elementType": "Note",
@@ -2547,83 +1423,84 @@
     "vocalExpressionNeume": "Psifiston",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "σι",
-    "id": 320
+    "id": 168
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "measureNumber": "Three",
     "lyrics": "ως",
-    "id": 321
+    "id": 169
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Elaphron",
     "ison": "Ison.Vou",
     "lyrics": "υ",
-    "id": 322
+    "id": 170
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "περ",
-    "id": 323
+    "id": 171
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "lyrics": "η",
-    "id": 324
+    "id": 172
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Petasti",
     "lyrics": "μων",
-    "id": 325
+    "id": 173
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "κα",
-    "id": 326
+    "lineBreak": true,
+    "id": 174
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "τα",
-    "id": 327
+    "id": 175
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "δε",
-    "id": 328
+    "id": 176
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "PetastiWithIson",
     "lyrics": "ξα",
-    "id": 329
+    "id": 177
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "με",
-    "id": 330
+    "id": 178
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "νος",
-    "id": 331
+    "id": 179
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "VareiaDotted",
     "measureNumber": "Three",
-    "id": 332
+    "id": 180
    },
    {
     "elementType": "Martyria",
@@ -2631,34 +1508,34 @@
     "note": "Pa",
     "rootSign": "Alpha",
     "scale": "Diatonic",
-    "id": 333
+    "id": 181
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "ison": "Ison.Unison",
     "lyrics": "δι",
-    "id": 334
+    "id": 182
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "ου",
-    "id": 335
+    "id": 183
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "measureNumber": "Three",
     "lyrics": "α",
-    "id": 336
+    "id": 184
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "να",
-    "id": 337
+    "id": 185
    },
    {
     "elementType": "Note",
@@ -2666,33 +1543,34 @@
     "vocalExpressionNeume": "Psifiston",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "στη",
-    "id": 338
+    "id": 186
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "σας",
-    "id": 339
+    "id": 187
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "fthora": "DiatonicGa_Top",
     "lyrics": "τον",
-    "id": 340
+    "lineBreak": true,
+    "id": 188
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "RunningElaphron",
     "lyrics": "πρω",
-    "id": 341
+    "id": 189
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "το",
-    "id": 342
+    "id": 190
    },
    {
     "elementType": "Note",
@@ -2700,7 +1578,7 @@
     "gorgonNeume": "Gorgon_Top",
     "measureNumber": "Three",
     "lyrics": "ο",
-    "id": 343
+    "id": 191
    },
    {
     "elementType": "Note",
@@ -2708,19 +1586,19 @@
     "fthora": "SoftChromaticThi_Top",
     "ison": "Ison.Thi",
     "lyrics": "πλα",
-    "id": 344
+    "id": 192
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "στον",
-    "id": 345
+    "id": 193
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "VareiaDotted",
-    "id": 346
+    "id": 194
    },
    {
     "elementType": "Martyria",
@@ -2728,7 +1606,7 @@
     "note": "Pa",
     "rootSign": "Alpha",
     "scale": "Diatonic",
-    "id": 347
+    "id": 195
    },
    {
     "elementType": "Note",
@@ -2736,34 +1614,35 @@
     "vocalExpressionNeume": "Psifiston",
     "measureBarLeft": "MeasureBarTopAbove",
     "lyrics": "ε",
-    "id": 348
+    "id": 196
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "measureNumber": "Three",
     "lyrics": "σω",
-    "id": 349
+    "id": 197
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "σεν",
-    "id": 350
+    "id": 198
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "εκ",
-    "id": 351
+    "id": 199
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "measureBarRight": "MeasureBarRight",
     "lyrics": "θα",
-    "id": 352
+    "lineBreak": true,
+    "id": 200
    },
    {
     "elementType": "Note",
@@ -2771,27 +1650,27 @@
     "timeNeume": "Klasma_Bottom",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "να",
-    "id": 353
+    "id": 201
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "measureNumber": "Three",
     "lyrics": "του",
-    "id": 354
+    "id": 202
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "τας",
-    "id": 355
+    "id": 203
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "ψυ",
-    "id": 356
+    "id": 204
    },
    {
     "elementType": "Note",
@@ -2800,20 +1679,26 @@
     "measureBarLeft": "MeasureBarRight",
     "ison": "Ison.Unison",
     "lyrics": "χα",
-    "id": 357
+    "id": 205
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "measureNumber": "Three",
     "lyrics": "ας",
-    "id": 358
+    "id": 206
    },
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "η",
-    "id": 359
+    "id": 207
+   },
+   {
+    "elementType": "Tempo",
+    "neume": "Moderate",
+    "bpm": 100,
+    "id": 208
    },
    {
     "elementType": "Note",
@@ -2822,7 +1707,7 @@
     "measureBarLeft": "MeasureBarTopAbove",
     "measureNumber": "Four",
     "lyrics": "μω",
-    "id": 360
+    "id": 209
    },
    {
     "elementType": "Note",
@@ -2830,7 +1715,7 @@
     "vocalExpressionNeume": "HomalonConnecting",
     "timeNeume": "Klasma_Top",
     "lyrics": "ω",
-    "id": 361
+    "id": 210
    },
    {
     "elementType": "Note",
@@ -2839,7 +1724,7 @@
     "timeNeume": "Klasma_Top",
     "measureBarLeft": "MeasureBarTopAbove",
     "lyrics": "ων",
-    "id": 362
+    "id": 211
    },
    {
     "elementType": "Martyria",
@@ -2848,11 +1733,11 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "id": 363
+    "id": 212
    },
    {
     "elementType": "Empty",
-    "id": 364
+    "id": 213
    }
   ],
   "lyrics": {

@@ -8,8 +8,8 @@
   "pageHeight": 1122.5196850393702,
   "topMargin": 19.200000000000003,
   "bottomMargin": 19.200000000000003,
-  "leftMargin": 96,
-  "rightMargin": 96,
+  "leftMargin": 72,
+  "rightMargin": 72,
   "headerMargin": 0,
   "footerMargin": 48,
   "firstPageNumber": 1,
@@ -21,12 +21,12 @@
   "lyricsDefaultColor": "#000000",
   "lyricsDefaultStrokeWidth": 0,
   "lyricsVerticalOffset": -4.800000000000001,
-  "lyricsMinimumSpacing": 4.800000000000001,
+  "lyricsMinimumSpacing": 3,
   "lyricsMelismaCutoffWidth": 6.666666666666667,
   "neumeDefaultFontFamily": "Neanes",
   "neumeDefaultFontSize": 33.333333333333336,
   "neumeDefaultColor": "#000000",
-  "neumeDefaultSpacing": 2.88,
+  "neumeDefaultSpacing": 1.5,
   "neumeDefaultStrokeWidth": 0,
   "modeKeyDefaultColor": "#000000",
   "modeKeyDefaultStrokeWidth": 0,
@@ -59,7 +59,7 @@
   "tempoDefaultColor": "#000000",
   "tempoDefaultStrokeWidth": 0,
   "dropCapDefaultFontFamily": "Athonite",
-  "dropCapDefaultFontSize": 80,
+  "dropCapDefaultFontSize": 60,
   "dropCapDefaultFontWeight": "400",
   "dropCapDefaultFontStyle": "normal",
   "dropCapDefaultColor": "#FF0000",
@@ -422,6 +422,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "φα",
+    "lineBreak": true,
     "id": 18
    },
    {
@@ -515,6 +516,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "ερ",
+    "lineBreak": true,
     "id": 33
    },
    {
@@ -612,6 +614,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "την",
+    "lineBreak": true,
     "id": 49
    },
    {
@@ -711,6 +714,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "VareiaDotted",
+    "lineBreak": true,
     "id": 65
    },
    {
@@ -793,6 +797,7 @@
     "elementType": "Note",
     "quantitativeNeume": "RunningElaphron",
     "lyrics": "ξως",
+    "lineBreak": true,
     "id": 78
    },
    {
@@ -835,8 +840,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 84
    },
    {
@@ -937,6 +940,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "Κυ",
+    "lineBreak": true,
     "id": 99
    },
    {
@@ -959,8 +963,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 102
    },
    {
@@ -1064,6 +1066,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "πε",
+    "lineBreak": true,
     "id": 117
    },
    {
@@ -1163,6 +1166,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "τες",
+    "lineBreak": true,
     "id": 133
    },
    {
@@ -1261,6 +1265,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "σοι",
+    "lineBreak": true,
     "id": 149
    },
    {
@@ -1355,6 +1360,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "lyrics": "ε",
+    "lineBreak": true,
     "id": 164
    },
    {
@@ -1452,8 +1458,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 179
    },
    {
@@ -1554,6 +1558,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "Κυ",
+    "lineBreak": true,
     "id": 194
    },
    {
@@ -1576,8 +1581,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 197
    },
    {
@@ -1671,6 +1674,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "της",
+    "lineBreak": true,
     "id": 211
    },
    {
@@ -1755,6 +1759,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "lyrics": "τον",
+    "lineBreak": true,
     "id": 224
    },
    {
@@ -1847,6 +1852,7 @@
     "quantitativeNeume": "Oligon",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "στα",
+    "lineBreak": true,
     "id": 238
    },
    {
@@ -1940,6 +1946,7 @@
     "elementType": "Note",
     "quantitativeNeume": "RunningElaphron",
     "lyrics": "του",
+    "lineBreak": true,
     "id": 253
    },
    {
@@ -2030,6 +2037,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "παν",
+    "lineBreak": true,
     "id": 267
    },
    {
@@ -2102,8 +2110,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 278
    },
    {
@@ -2198,6 +2204,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "η",
+    "lineBreak": true,
     "id": 292
    },
    {
@@ -2214,8 +2221,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 294
    },
    {
@@ -2316,6 +2321,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "α",
+    "lineBreak": true,
     "id": 309
    },
    {
@@ -2415,6 +2421,7 @@
     "quantitativeNeume": "Oligon",
     "vocalExpressionNeume": "Psifiston",
     "lyrics": "κτι",
+    "lineBreak": true,
     "id": 325
    },
    {
@@ -2507,6 +2514,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "ηυ",
+    "lineBreak": true,
     "id": 340
    },
    {
@@ -2608,7 +2616,7 @@
     "note": "Pa",
     "rootSign": "Alpha",
     "scale": "Diatonic",
-    "alignRight": true,
+    "lineBreak": true,
     "id": 356
    },
    {
@@ -2689,6 +2697,7 @@
     "elementType": "Note",
     "quantitativeNeume": "RunningElaphron",
     "lyrics": "τας",
+    "lineBreak": true,
     "id": 369
    },
    {
@@ -2725,8 +2734,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 374
    },
    {
@@ -2874,6 +2881,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "μων",
+    "lineBreak": true,
     "id": 392
    },
    {
@@ -2888,8 +2896,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 394
    },
    {
@@ -2982,6 +2988,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "σο",
+    "lineBreak": true,
     "id": 408
    },
    {
@@ -3075,6 +3082,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "ε",
+    "lineBreak": true,
     "id": 423
    },
    {
@@ -3172,6 +3180,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "κα",
+    "lineBreak": true,
     "id": 439
    },
    {
@@ -3271,6 +3280,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "VareiaDotted",
+    "lineBreak": true,
     "id": 455
    },
    {
@@ -3353,6 +3363,7 @@
     "elementType": "Note",
     "quantitativeNeume": "RunningElaphron",
     "lyrics": "καρ",
+    "lineBreak": true,
     "id": 468
    },
    {
@@ -3395,8 +3406,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 474
    },
    {
@@ -3490,6 +3499,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "ω",
+    "lineBreak": true,
     "id": 488
    },
    {
@@ -3522,8 +3532,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 493
    },
    {
@@ -3618,6 +3626,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "ρι",
+    "lineBreak": true,
     "id": 507
    },
    {
@@ -3711,6 +3720,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "υ",
+    "lineBreak": true,
     "id": 522
    },
    {
@@ -3808,6 +3818,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "τους",
+    "lineBreak": true,
     "id": 538
    },
    {
@@ -3907,6 +3918,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "VareiaDotted",
+    "lineBreak": true,
     "id": 554
    },
    {
@@ -3989,6 +4001,7 @@
     "elementType": "Note",
     "quantitativeNeume": "RunningElaphron",
     "lyrics": "θω",
+    "lineBreak": true,
     "id": 567
    },
    {
@@ -4031,8 +4044,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 573
    },
    {
@@ -4126,6 +4137,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "των",
+    "lineBreak": true,
     "id": 587
    },
    {
@@ -4177,8 +4189,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 595
    },
    {
@@ -4273,6 +4283,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "φις",
+    "lineBreak": true,
     "id": 609
    },
    {
@@ -4366,6 +4377,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "α",
+    "lineBreak": true,
     "id": 624
    },
    {
@@ -4463,6 +4475,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "α",
+    "lineBreak": true,
     "id": 640
    },
    {
@@ -4562,6 +4575,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "VareiaDotted",
+    "lineBreak": true,
     "id": 656
    },
    {
@@ -4660,6 +4674,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "γε",
+    "lineBreak": true,
     "id": 672
    },
    {
@@ -4690,8 +4705,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 676
    },
    {
@@ -4822,6 +4835,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "νον",
+    "lineBreak": true,
     "id": 692
    },
    {
@@ -4911,6 +4925,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "lyrics": "κλη",
+    "lineBreak": true,
     "id": 707
    },
    {
@@ -4998,6 +5013,7 @@
     "quantitativeNeume": "Oligon",
     "vocalExpressionNeume": "Psifiston",
     "lyrics": "ω",
+    "lineBreak": true,
     "id": 721
    },
    {
@@ -5046,8 +5062,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 728
    },
    {
@@ -5148,6 +5162,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "Κυ",
+    "lineBreak": true,
     "id": 743
    },
    {
@@ -5170,8 +5185,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 746
    },
    {
@@ -5271,6 +5284,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "το",
+    "lineBreak": true,
     "id": 760
    },
    {
@@ -5360,6 +5374,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "lyrics": "α",
+    "lineBreak": true,
     "id": 775
    },
    {
@@ -5448,6 +5463,7 @@
     "quantitativeNeume": "Apostrophos",
     "measureBarRight": "MeasureBarRight",
     "lyrics": "τα",
+    "lineBreak": true,
     "id": 789
    },
    {
@@ -5504,8 +5520,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 797
    },
    {
@@ -5606,6 +5620,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "Κυ",
+    "lineBreak": true,
     "id": 812
    },
    {
@@ -5628,8 +5643,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 815
    },
    {
@@ -5729,6 +5742,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "σου",
+    "lineBreak": true,
     "id": 830
    },
    {
@@ -5821,6 +5835,7 @@
     "quantitativeNeume": "Oligon",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "χουν",
+    "lineBreak": true,
     "id": 845
    },
    {
@@ -5902,6 +5917,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Elaphron",
     "lyrics": "συγ",
+    "lineBreak": true,
     "id": 858
    },
    {
@@ -5981,8 +5997,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 870
    },
    {
@@ -6077,6 +6091,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "η",
+    "lineBreak": true,
     "id": 884
    },
    {
@@ -6093,8 +6108,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 886
    },
    {
@@ -6192,6 +6205,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "λων",
+    "lineBreak": true,
     "id": 900
    },
    {
@@ -6281,6 +6295,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "lyrics": "καρ",
+    "lineBreak": true,
     "id": 915
    },
    {
@@ -6376,6 +6391,7 @@
     "quantitativeNeume": "Ison",
     "vocalExpressionNeume": "Psifiston",
     "lyrics": "το",
+    "lineBreak": true,
     "id": 930
    },
    {
@@ -6424,8 +6440,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 937
    },
    {
@@ -6573,6 +6587,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "μων",
+    "lineBreak": true,
     "id": 955
    },
    {
@@ -6587,8 +6602,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 957
    },
    {
@@ -6687,6 +6700,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "του",
+    "lineBreak": true,
     "id": 971
    },
    {
@@ -6776,6 +6790,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "lyrics": "α",
+    "lineBreak": true,
     "id": 986
    },
    {
@@ -6867,6 +6882,7 @@
     "vocalExpressionNeume": "Psifiston",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "δυ",
+    "lineBreak": true,
     "id": 1000
    },
    {
@@ -6946,8 +6962,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 1010
    },
    {
@@ -7041,6 +7055,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "ω",
+    "lineBreak": true,
     "id": 1024
    },
    {
@@ -7074,8 +7089,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 1029
    },
    {
@@ -7181,6 +7194,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "α",
+    "lineBreak": true,
     "id": 1044
    },
    {
@@ -7271,6 +7285,7 @@
     "quantitativeNeume": "OligonPlusKentemata",
     "vocalExpressionNeume": "Psifiston",
     "lyrics": "λα",
+    "lineBreak": true,
     "id": 1059
    },
    {
@@ -7359,6 +7374,7 @@
     "vocalExpressionNeume": "Psifiston",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "τει",
+    "lineBreak": true,
     "id": 1073
    },
    {
@@ -7407,8 +7423,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 1080
    },
    {
@@ -7502,6 +7516,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "των",
+    "lineBreak": true,
     "id": 1094
    },
    {
@@ -7554,8 +7569,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 1102
    },
    {
@@ -7653,6 +7666,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "μου",
+    "lineBreak": true,
     "id": 1116
    },
    {
@@ -7742,6 +7756,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "lyrics": "α",
+    "lineBreak": true,
     "id": 1131
    },
    {
@@ -7834,6 +7849,7 @@
     "quantitativeNeume": "Ison",
     "vocalExpressionNeume": "Psifiston",
     "lyrics": "ω",
+    "lineBreak": true,
     "id": 1146
    },
    {
@@ -7897,8 +7913,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 1155
    },
    {

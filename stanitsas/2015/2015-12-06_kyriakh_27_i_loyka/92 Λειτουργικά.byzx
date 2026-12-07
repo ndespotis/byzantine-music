@@ -8,8 +8,8 @@
   "pageHeight": 1122.5196850393702,
   "topMargin": 19.200000000000003,
   "bottomMargin": 19.200000000000003,
-  "leftMargin": 96,
-  "rightMargin": 96,
+  "leftMargin": 72,
+  "rightMargin": 72,
   "headerMargin": 0,
   "footerMargin": 48,
   "firstPageNumber": 1,
@@ -21,12 +21,12 @@
   "lyricsDefaultColor": "#000000",
   "lyricsDefaultStrokeWidth": 0,
   "lyricsVerticalOffset": -4.800000000000001,
-  "lyricsMinimumSpacing": 4.800000000000001,
+  "lyricsMinimumSpacing": 3,
   "lyricsMelismaCutoffWidth": 6.666666666666667,
   "neumeDefaultFontFamily": "Neanes",
   "neumeDefaultFontSize": 33.333333333333336,
   "neumeDefaultColor": "#000000",
-  "neumeDefaultSpacing": 2.88,
+  "neumeDefaultSpacing": 1.5,
   "neumeDefaultStrokeWidth": 0,
   "modeKeyDefaultColor": "#000000",
   "modeKeyDefaultStrokeWidth": 0,
@@ -59,7 +59,7 @@
   "tempoDefaultColor": "#000000",
   "tempoDefaultStrokeWidth": 0,
   "dropCapDefaultFontFamily": "Athonite",
-  "dropCapDefaultFontSize": 80,
+  "dropCapDefaultFontSize": 60,
   "dropCapDefaultFontWeight": "400",
   "dropCapDefaultFontStyle": "normal",
   "dropCapDefaultColor": "#FF0000",
@@ -399,8 +399,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 16
    },
    {
@@ -505,8 +503,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 31
    },
    {
@@ -607,8 +603,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 45
    },
    {
@@ -697,8 +691,6 @@
     "scale": "Diatonic",
     "fthora": "SoftChromaticPa_Top",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 57
    },
    {
@@ -805,8 +797,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 72
    },
    {
@@ -926,7 +916,7 @@
     "note": "Pa",
     "rootSign": "Alpha",
     "scale": "Diatonic",
-    "alignRight": true,
+    "lineBreak": true,
     "id": 89
    },
    {
@@ -945,8 +935,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 91
    },
    {
@@ -1027,8 +1015,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 102
    },
    {
@@ -1130,8 +1116,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 116
    },
    {
@@ -1238,8 +1222,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 131
    },
    {
@@ -1331,8 +1313,6 @@
     "scale": "Diatonic",
     "fthora": "SoftChromaticPa_Top",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 143
    },
    {
@@ -1441,8 +1421,6 @@
     "scale": "Diatonic",
     "fthora": "DiatonicThi_Top",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 158
    },
    {
@@ -1555,8 +1533,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 174
    },
    {
@@ -1645,8 +1621,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 186
    },
    {
@@ -1691,8 +1665,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 191
    },
    {
@@ -1781,8 +1753,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 203
    },
    {
@@ -1895,6 +1865,7 @@
     "gorgonNeume": "Gorgon_Top",
     "ison": "Ison.Ga",
     "lyrics": "ι",
+    "lineBreak": true,
     "id": 219
    },
    {
@@ -2012,6 +1983,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "VareiaDotted",
+    "lineBreak": true,
     "id": 237
    },
    {
@@ -2115,6 +2087,7 @@
     "fthora": "SoftChromaticPa_Top",
     "ison": "Ison.Thi",
     "lyrics": "α",
+    "lineBreak": true,
     "id": 252
    },
    {
@@ -2204,6 +2177,7 @@
     "quantitativeNeume": "PetastiPlusHyporoe",
     "gorgonNeume": "Gorgon_Top",
     "lyrics": "η",
+    "lineBreak": true,
     "id": 265
    },
    {
@@ -2306,6 +2280,7 @@
     "quantitativeNeume": "Apostrophos",
     "vareia": true,
     "lyrics": "ρυ",
+    "lineBreak": true,
     "id": 280
    },
    {
@@ -2371,8 +2346,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 288
    },
    {
@@ -2474,6 +2447,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Petasti",
     "lyrics": "Πνε",
+    "lineBreak": true,
     "id": 303
    },
    {
@@ -2584,6 +2558,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Elaphron",
     "lyrics": "και",
+    "lineBreak": true,
     "id": 319
    },
    {
@@ -2697,6 +2672,7 @@
     "quantitativeNeume": "Ison",
     "timeNeume": "Dipli",
     "lyrics": "στον",
+    "lineBreak": true,
     "id": 335
    },
    {
@@ -2723,8 +2699,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 338
    },
    {
@@ -2834,6 +2808,7 @@
     "elementType": "Note",
     "quantitativeNeume": "RunningElaphron",
     "lyrics": "αν",
+    "lineBreak": true,
     "id": 353
    },
    {
@@ -2948,8 +2923,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 368
    },
    {
@@ -3043,8 +3016,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 381
    },
    {
@@ -3157,8 +3128,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 397
    },
    {
@@ -3286,6 +3255,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Cross",
+    "lineBreak": true,
     "id": 414
    },
    {
@@ -3371,8 +3341,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 425
    },
    {
@@ -3471,7 +3439,7 @@
     "note": "Pa",
     "rootSign": "Alpha",
     "scale": "Diatonic",
-    "alignRight": true,
+    "lineBreak": true,
     "id": 439
    },
    {
@@ -3562,6 +3530,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "VareiaDotted",
+    "lineBreak": true,
     "id": 453
    },
    {
@@ -3665,6 +3634,7 @@
     "quantitativeNeume": "Oligon",
     "vocalExpressionNeume": "Psifiston",
     "lyrics": "γη",
+    "lineBreak": true,
     "id": 468
    },
    {
@@ -3751,6 +3721,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "lyrics": "υ",
+    "lineBreak": true,
     "id": 482
    },
    {
@@ -3856,6 +3827,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "lyrics": "ο",
+    "lineBreak": true,
     "id": 498
    },
    {
@@ -3956,6 +3928,7 @@
     "quantitativeNeume": "Oligon",
     "vocalExpressionNeume": "Antikenoma",
     "lyrics": "ι",
+    "lineBreak": true,
     "id": 513
    },
    {
@@ -4067,6 +4040,7 @@
     "quantitativeNeume": "Apostrophos",
     "gorgonNeume": "Gorgon_Top",
     "lyrics": "υ",
+    "lineBreak": true,
     "id": 529
    },
    {
@@ -4151,8 +4125,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 541
    },
    {
@@ -4282,8 +4254,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 558
    },
    {
@@ -4401,6 +4371,7 @@
     "gorgonNeume": "Gorgon_Top",
     "timeNeume": "Hapli",
     "lyrics": "α",
+    "lineBreak": true,
     "id": 573
    },
    {
@@ -4431,9 +4402,9 @@
     "note": "Pa",
     "rootSign": "Alpha",
     "scale": "Diatonic",
+    "tempo": "SlowerAbove",
+    "bpm": 56,
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 577
    },
    {
@@ -4541,6 +4512,7 @@
     "quantitativeNeume": "KentemataPlusOligon",
     "gorgonNeume": "DigorgonDottedLeft1",
     "lyrics": "ε",
+    "lineBreak": true,
     "id": 592
    },
    {
@@ -4648,6 +4620,7 @@
     "quantitativeNeume": "Apostrophos",
     "gorgonNeume": "Digorgon",
     "lyrics": "ε",
+    "lineBreak": true,
     "id": 608
    },
    {
@@ -4740,6 +4713,7 @@
     "elementType": "Note",
     "quantitativeNeume": "KentemataPlusOligon",
     "lyrics": "υ",
+    "lineBreak": true,
     "id": 622
    },
    {
@@ -4843,6 +4817,7 @@
     "secondaryGorgonNeumeOffsetX": -0.87,
     "secondaryGorgonNeumeOffsetY": 0.21,
     "lyrics": "ε",
+    "lineBreak": true,
     "id": 637
    },
    {
@@ -4962,6 +4937,7 @@
     "quantitativeNeume": "Apostrophos",
     "gorgonNeume": "Gorgon_Bottom",
     "lyrics": "ο",
+    "lineBreak": true,
     "id": 654
    },
    {
@@ -5077,8 +5053,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 670
    },
    {
@@ -5183,6 +5157,7 @@
     "quantitativeNeume": "Ison",
     "timeNeume": "Klasma_Top",
     "lyrics": "α",
+    "lineBreak": true,
     "id": 685
    },
    {
@@ -5290,6 +5265,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "lyrics": "ε",
+    "lineBreak": true,
     "id": 701
    },
    {
@@ -5401,6 +5377,7 @@
     "quantitativeNeume": "Apostrophos",
     "gorgonNeume": "Gorgon_Top",
     "lyrics": "ο",
+    "lineBreak": true,
     "id": 717
    },
    {
@@ -5492,6 +5469,7 @@
     "quantitativeNeume": "Hyporoe",
     "gorgonNeume": "Gorgon_Top",
     "lyrics": "ι",
+    "lineBreak": true,
     "id": 731
    },
    {
@@ -5584,6 +5562,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Elaphron",
     "lyrics": "το",
+    "lineBreak": true,
     "id": 745
    },
    {
@@ -5681,7 +5660,7 @@
     "note": "Pa",
     "rootSign": "Alpha",
     "scale": "Diatonic",
-    "alignRight": true,
+    "lineBreak": true,
     "id": 760
    },
    {
@@ -5810,6 +5789,7 @@
     "quantitativeNeume": "Hyporoe",
     "gorgonNeume": "DigorgonDottedLeft1",
     "lyrics": "ου",
+    "lineBreak": true,
     "id": 779
    },
    {
@@ -5920,6 +5900,7 @@
     "quantitativeNeume": "Kentemata",
     "gorgonNeume": "Gorgon_Bottom",
     "lyrics": "ω",
+    "lineBreak": true,
     "id": 795
    },
    {
@@ -6030,7 +6011,7 @@
     "note": "Pa",
     "rootSign": "Alpha",
     "scale": "Diatonic",
-    "alignRight": true,
+    "lineBreak": true,
     "id": 812
    },
    {
@@ -6139,7 +6120,7 @@
     "note": "Pa",
     "rootSign": "Alpha",
     "scale": "Diatonic",
-    "alignRight": true,
+    "lineBreak": true,
     "id": 828
    },
    {
@@ -6251,6 +6232,7 @@
     "quantitativeNeume": "KentemataPlusOligon",
     "gorgonNeume": "Gorgon_Top",
     "lyrics": "ω",
+    "lineBreak": true,
     "id": 844
    },
    {
@@ -6358,6 +6340,7 @@
     "quantitativeNeume": "Hyporoe",
     "gorgonNeume": "DigorgonDottedLeft1",
     "lyrics": "ει",
+    "lineBreak": true,
     "id": 860
    },
    {
@@ -6466,6 +6449,7 @@
     "measureBarRight": "MeasureBarRight",
     "ison": "Ison.Ga",
     "lyrics": "Θε",
+    "lineBreak": true,
     "id": 876
    },
    {
@@ -6570,6 +6554,7 @@
     "quantitativeNeume": "Hyporoe",
     "gorgonNeume": "Gorgon_Top",
     "lyrics": "ου",
+    "lineBreak": true,
     "id": 891
    },
    {
@@ -6664,6 +6649,7 @@
     "quantitativeNeume": "OligonPlusKentemata",
     "gorgonNeume": "DigorgonDottedLeft1",
     "lyrics": "το",
+    "lineBreak": true,
     "id": 905
    },
    {
@@ -6772,6 +6758,7 @@
     "quantitativeNeume": "KentemataPlusOligon",
     "gorgonNeume": "Digorgon",
     "lyrics": "ε",
+    "lineBreak": true,
     "id": 921
    },
    {
@@ -6876,6 +6863,7 @@
     "quantitativeNeume": "Hyporoe",
     "gorgonNeume": "DigorgonDottedLeft1",
     "lyrics": "υ",
+    "lineBreak": true,
     "id": 936
    },
    {
@@ -6986,7 +6974,7 @@
     "note": "Pa",
     "rootSign": "Alpha",
     "scale": "Diatonic",
-    "alignRight": true,
+    "lineBreak": true,
     "id": 952
    },
    {
@@ -7081,6 +7069,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "VareiaDotted",
+    "lineBreak": true,
     "id": 966
    },
    {
@@ -7112,8 +7101,6 @@
     "rootSign": "Alpha",
     "scale": "Diatonic",
     "alignRight": true,
-    "lineBreak": true,
-    "lineBreakType": "Left",
     "id": 970
    },
    {

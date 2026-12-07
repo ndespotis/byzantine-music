@@ -8,8 +8,8 @@
   "pageHeight": 1122.5196850393702,
   "topMargin": 19.200000000000003,
   "bottomMargin": 19.200000000000003,
-  "leftMargin": 96,
-  "rightMargin": 96,
+  "leftMargin": 72,
+  "rightMargin": 72,
   "headerMargin": 0,
   "footerMargin": 48,
   "firstPageNumber": 1,
@@ -21,12 +21,12 @@
   "lyricsDefaultColor": "#000000",
   "lyricsDefaultStrokeWidth": 0,
   "lyricsVerticalOffset": -4.800000000000001,
-  "lyricsMinimumSpacing": 4.800000000000001,
+  "lyricsMinimumSpacing": 3,
   "lyricsMelismaCutoffWidth": 6.666666666666667,
   "neumeDefaultFontFamily": "Neanes",
   "neumeDefaultFontSize": 33.333333333333336,
   "neumeDefaultColor": "#000000",
-  "neumeDefaultSpacing": 2.88,
+  "neumeDefaultSpacing": 1.5,
   "neumeDefaultStrokeWidth": 0,
   "modeKeyDefaultColor": "#000000",
   "modeKeyDefaultStrokeWidth": 0,
@@ -59,7 +59,7 @@
   "tempoDefaultColor": "#000000",
   "tempoDefaultStrokeWidth": 0,
   "dropCapDefaultFontFamily": "Athonite",
-  "dropCapDefaultFontSize": 80,
+  "dropCapDefaultFontSize": 60,
   "dropCapDefaultFontWeight": "400",
   "dropCapDefaultFontStyle": "normal",
   "dropCapDefaultColor": "#FF0000",
@@ -370,6 +370,7 @@
     "quantitativeNeume": "PetastiPlusOligon",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "ω",
+    "lineBreak": true,
     "id": 13
    },
    {
@@ -467,6 +468,7 @@
     "timeNeume": "Klasma_Top",
     "measureBarLeft": "MeasureBarTopAbove",
     "lyrics": "ται",
+    "lineBreak": true,
     "id": 27
    },
    {
@@ -549,6 +551,7 @@
     "quantitativeNeume": "OligonPlusKentimaAbove",
     "measureBarLeft": "MeasureBarTopAbove",
     "lyrics": "χο",
+    "lineBreak": true,
     "id": 39
    },
    {
@@ -648,6 +651,7 @@
     "quantitativeNeume": "Apostrophos",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "κου",
+    "lineBreak": true,
     "id": 53
    },
    {
@@ -744,6 +748,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Ison",
     "lyrics": "Αγ",
+    "lineBreak": true,
     "id": 67
    },
    {
@@ -845,6 +850,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "lyrics": "λη",
+    "lineBreak": true,
     "id": 82
    },
    {
@@ -950,6 +956,7 @@
     "quantitativeNeume": "Ison",
     "measureBarRight": "MeasureBarRight",
     "lyrics": "αι",
+    "lineBreak": true,
     "id": 98
    },
    {
