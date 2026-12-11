@@ -492,10 +492,10 @@
    },
    {
     "elementType": "Martyria",
-    "auto": true,
-    "note": "Pa",
+    "auto": false,
+    "note": "Thi",
     "rootSign": "Alpha",
-    "scale": "Diatonic",
+    "scale": "SoftChromatic",
     "alignRight": true,
     "id": 28
    },
@@ -659,10 +659,10 @@
    },
    {
     "elementType": "Martyria",
-    "auto": true,
-    "note": "Pa",
+    "auto": false,
+    "note": "Thi",
     "rootSign": "Alpha",
-    "scale": "Diatonic",
+    "scale": "SoftChromatic",
     "alignRight": true,
     "id": 50
    },
@@ -826,10 +826,10 @@
    },
    {
     "elementType": "Martyria",
-    "auto": true,
-    "note": "Pa",
+    "auto": false,
+    "note": "Thi",
     "rootSign": "Alpha",
-    "scale": "Diatonic",
+    "scale": "SoftChromatic",
     "alignRight": true,
     "id": 72
    },
