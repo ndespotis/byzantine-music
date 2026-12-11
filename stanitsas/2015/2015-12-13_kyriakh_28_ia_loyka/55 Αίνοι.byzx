@@ -371,6 +371,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
+    "fthora": "GeneralFlat_Top",
     "lyrics": "νε",
     "id": 13
    },
@@ -1114,6 +1115,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
+    "fthora": "GeneralFlat_Top",
     "ison": "Ison.Ke",
     "lyrics": "το",
     "id": 121
@@ -1459,6 +1461,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
+    "fthora": "GeneralFlat_Top",
     "lyrics": "σοι",
     "id": 171
    },
@@ -2536,6 +2539,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
+    "fthora": "GeneralFlat_Top",
     "ison": "Ison.Ga",
     "lyrics": "η",
     "id": 330
@@ -3916,6 +3920,7 @@
     "elementType": "Note",
     "quantitativeNeume": "PetastiWithIson",
     "timeNeume": "Klasma_Bottom",
+    "fthora": "Enharmonic_Top",
     "ison": "Ison.Unison",
     "lyrics": "τα",
     "id": 539
@@ -4408,6 +4413,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
+    "fthora": "GeneralFlat_Top",
     "lyrics": "φω",
     "id": 610
    },

@@ -2516,6 +2516,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "OligonPlusKentimaAbove",
+    "fthora": "DiatonicNiLow_Top",
     "timeNeume": "Tripli",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "α",
@@ -2664,6 +2665,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "OligonPlusKentimaAbove",
+    "fthora": "Spathi_Top",
     "timeNeume": "Dipli",
     "lyrics": "α",
     "id": 349
@@ -2918,6 +2920,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Hyporoe",
+    "gorgonNeume": "TrigorgonDottedLeft1",
     "lyrics": "α",
     "id": 386
    },
@@ -3337,6 +3340,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "OligonPlusHypsiliRight",
+    "fthora": "DiatonicNiHigh_Top",
     "timeNeume": "Tripli",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "σα",

@@ -406,6 +406,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
+    "fthora": "GeneralFlat_Top",
     "lyrics": "λο",
     "id": 19
    },
@@ -720,6 +721,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
+    "fthora": "GeneralFlat_Top",
     "lyrics": "λο",
     "id": 60
    },
@@ -933,6 +935,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
+    "fthora": "GeneralFlat_Top",
     "lyrics": "α",
     "id": 93
    },

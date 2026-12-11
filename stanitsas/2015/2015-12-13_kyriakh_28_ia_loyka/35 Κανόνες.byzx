@@ -353,6 +353,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
+    "fthora": "GeneralFlat_Top",
     "lyrics": "τα",
     "id": 7
    },
@@ -1033,6 +1034,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
+    "fthora": "GeneralFlat_Top",
     "lyrics": "την",
     "id": 110
    },
@@ -1676,6 +1678,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
+    "fthora": "GeneralFlat_Top",
     "lyrics": "κη",
     "id": 208
    },
@@ -2318,6 +2321,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
+    "fthora": "GeneralFlat_Top",
     "lyrics": "λη",
     "id": 305
    },
@@ -5292,6 +5296,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
+    "fthora": "GeneralFlat_Top",
     "lyrics": "μη",
     "id": 747
    },
@@ -5795,6 +5800,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
+    "fthora": "GeneralFlat_Top",
     "lyrics": "σταυ",
     "id": 822
    },
@@ -6292,6 +6298,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
+    "fthora": "GeneralFlat_Top",
     "lyrics": "σε",
     "id": 897
    },
@@ -6767,6 +6774,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
+    "fthora": "GeneralFlat_Top",
     "lyrics": "ξα",
     "id": 968
    },

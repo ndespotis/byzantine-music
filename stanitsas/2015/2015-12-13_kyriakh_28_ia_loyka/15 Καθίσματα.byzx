@@ -1157,6 +1157,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
+    "fthora": "GeneralFlat_Top",
     "lyrics": "πι",
     "id": 132
    },
@@ -1706,6 +1707,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
+    "fthora": "GeneralFlat_Top",
     "lyrics": "σω",
     "id": 213
    },

@@ -2559,6 +2559,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
+    "fthora": "GeneralFlat_Top",
     "lyrics": "Θε",
     "id": 332
    },
