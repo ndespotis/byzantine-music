@@ -58,7 +58,7 @@
   "martyriaDefaultStrokeWidth": 0,
   "tempoDefaultColor": "#000000",
   "tempoDefaultStrokeWidth": 0,
-  "dropCapDefaultFontFamily": "Athonite",
+  "dropCapDefaultFontFamily": "MgAgiaSofiaFixedSlav",
   "dropCapDefaultFontSize": 60,
   "dropCapDefaultFontWeight": "400",
   "dropCapDefaultFontStyle": "normal",
@@ -410,7 +410,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Τ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ῇ αὐτῇ ἡμέρᾳ, μνήμη τοῦ ὁσίου πατρὸς ἡμῶν Ἀρσενίου τοῦ ἐν τῷ Λάτρῳ.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Τ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ῇ αὐτῇ ἡμέρᾳ, μνήμη τοῦ ὁσίου πατρὸς ἡμῶν Ἀρσενίου τοῦ ἐν τῷ Λάτρῳ.</span></span><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\"> Ὁ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\"> ὅσιος Ἄρης ἐν εἰρήνῃ τελειοῦται,</span></span><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\"> Μ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">νήμη τοῦ ἁγίου νέου ἱερομάρτυρος Γαβριὴλ ἀρχιεπισκόπου Σερβίας, τοῦ ἐν Προύσῃ μαρτυρήσαντος κατὰ τὸ 1659.</span></span><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\"> Τ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ῇ αὐτῇ ἡμέρᾳ, Κυριακὴ τῶν ἁγίων Προπατόρων.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -418,55 +418,10 @@
     "modeChangePhysicalNote": "Pa",
     "modeChangeScale": "Diatonic",
     "modeChangeBpm": 120,
-    "height": 72,
+    "height": 174,
     "marginTop": 0,
     "marginBottom": 0,
     "id": 11
-   },
-   {
-    "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ὁ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\"> ὅσιος Ἄρης ἐν εἰρήνῃ τελειοῦται,</span></span></p>",
-    "contentBottom": "",
-    "contentLeft": "",
-    "contentRight": "",
-    "contentCenter": "",
-    "modeChangePhysicalNote": "Pa",
-    "modeChangeScale": "Diatonic",
-    "modeChangeBpm": 120,
-    "height": 38,
-    "marginTop": 0,
-    "marginBottom": 0,
-    "id": 12
-   },
-   {
-    "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Μ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">νήμη τοῦ ἁγίου νέου ἱερομάρτυρος Γαβριὴλ ἀρχιεπισκόπου Σερβίας, τοῦ ἐν Προύσῃ μαρτυρήσαντος κατὰ τὸ 1659.</span></span></p>",
-    "contentBottom": "",
-    "contentLeft": "",
-    "contentRight": "",
-    "contentCenter": "",
-    "modeChangePhysicalNote": "Pa",
-    "modeChangeScale": "Diatonic",
-    "modeChangeBpm": 120,
-    "height": 72,
-    "marginTop": 0,
-    "marginBottom": 0,
-    "id": 13
-   },
-   {
-    "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Τ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ῇ αὐτῇ ἡμέρᾳ, Κυριακὴ τῶν ἁγίων Προπατόρων.</span></span></p>",
-    "contentBottom": "",
-    "contentLeft": "",
-    "contentRight": "",
-    "contentCenter": "",
-    "modeChangePhysicalNote": "Pa",
-    "modeChangeScale": "Diatonic",
-    "modeChangeBpm": 120,
-    "height": 38,
-    "marginTop": 0,
-    "marginBottom": 0,
-    "id": 14
    },
    {
     "elementType": "RichTextBox",
@@ -481,7 +436,7 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 15
+    "id": 12
    },
    {
     "elementType": "RichTextBox",
@@ -496,7 +451,7 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 16
+    "id": 13
    },
    {
     "elementType": "RichTextBox",
@@ -511,7 +466,7 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 17
+    "id": 14
    },
    {
     "elementType": "RichTextBox",
@@ -526,7 +481,7 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 18
+    "id": 15
    },
    {
     "elementType": "RichTextBox",
@@ -541,11 +496,11 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 19
+    "id": 16
    },
    {
     "elementType": "Empty",
-    "id": 20
+    "id": 17
    }
   ],
   "lyrics": {

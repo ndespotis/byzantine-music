@@ -58,7 +58,7 @@
   "martyriaDefaultStrokeWidth": 0,
   "tempoDefaultColor": "#000000",
   "tempoDefaultStrokeWidth": 0,
-  "dropCapDefaultFontFamily": "Athonite",
+  "dropCapDefaultFontFamily": "MgAgiaSofiaFixedSlav",
   "dropCapDefaultFontSize": 60,
   "dropCapDefaultFontWeight": "400",
   "dropCapDefaultFontStyle": "normal",
@@ -304,7 +304,7 @@
    {
     "elementType": "DropCap",
     "content": "Κ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -441,7 +441,7 @@
    {
     "elementType": "DropCap",
     "content": "Υ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -1394,7 +1394,7 @@
    {
     "elementType": "DropCap",
     "content": "Δ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -1675,7 +1675,7 @@
    {
     "elementType": "DropCap",
     "content": "Υ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -1968,7 +1968,7 @@
    {
     "elementType": "DropCap",
     "content": "Κ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -2285,7 +2285,7 @@
    {
     "elementType": "DropCap",
     "content": "Κ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -2669,7 +2669,7 @@
    {
     "elementType": "DropCap",
     "content": "Π",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -2899,7 +2899,7 @@
    {
     "elementType": "DropCap",
     "content": "Ο",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -3122,7 +3122,7 @@
    {
     "elementType": "DropCap",
     "content": "Κ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -3423,7 +3423,7 @@
    {
     "elementType": "DropCap",
     "content": "Κ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -3631,7 +3631,7 @@
    {
     "elementType": "DropCap",
     "content": "Ε",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -3945,7 +3945,7 @@
    {
     "elementType": "DropCap",
     "content": "Γ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -4129,7 +4129,7 @@
    {
     "elementType": "DropCap",
     "content": "Ε",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -4319,7 +4319,7 @@
    {
     "elementType": "DropCap",
     "content": "Ε",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -4480,7 +4480,7 @@
    {
     "elementType": "DropCap",
     "content": "Κ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -4832,7 +4832,7 @@
    {
     "elementType": "DropCap",
     "content": "Κ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -5098,7 +5098,7 @@
    {
     "elementType": "DropCap",
     "content": "Ο",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -5264,7 +5264,7 @@
    {
     "elementType": "DropCap",
     "content": "Π",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -5402,7 +5402,7 @@
    {
     "elementType": "DropCap",
     "content": "Α",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -5611,7 +5611,7 @@
    {
     "elementType": "DropCap",
     "content": "Δ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -5738,7 +5738,7 @@
    {
     "elementType": "DropCap",
     "content": "Κ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -5891,7 +5891,7 @@
    {
     "elementType": "DropCap",
     "content": "Α",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -6021,7 +6021,7 @@
    {
     "elementType": "DropCap",
     "content": "Α",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -6565,7 +6565,7 @@
    {
     "elementType": "DropCap",
     "content": "Σ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,

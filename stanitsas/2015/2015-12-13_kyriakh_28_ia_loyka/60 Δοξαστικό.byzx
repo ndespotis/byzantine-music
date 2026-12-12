@@ -58,7 +58,7 @@
   "martyriaDefaultStrokeWidth": 0,
   "tempoDefaultColor": "#000000",
   "tempoDefaultStrokeWidth": 0,
-  "dropCapDefaultFontFamily": "Athonite",
+  "dropCapDefaultFontFamily": "MgAgiaSofiaFixedSlav",
   "dropCapDefaultFontSize": 60,
   "dropCapDefaultFontWeight": "400",
   "dropCapDefaultFontStyle": "normal",
@@ -278,7 +278,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:14pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἀπόδοσις</span></span></p>",
+    "content": "<p style=\"text-align:right;\"><span style=\"color:#ff0000;font-size:14pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἀπόδοσις</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -293,7 +293,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:14pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Θρ. Στανίτσα</span></span></p>",
+    "content": "<p style=\"text-align:right;\"><span style=\"color:#ff0000;font-size:14pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Θρ. Στανίτσα</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -333,7 +333,7 @@
    {
     "elementType": "DropCap",
     "content": "Δ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -541,7 +541,7 @@
    {
     "elementType": "DropCap",
     "content": "Δ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -1726,7 +1726,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "accidental": "Sharp_2_Left",
-    "lyrics": "∆α",
+    "lyrics": "Δα",
     "id": 209
    },
    {

@@ -58,7 +58,7 @@
   "martyriaDefaultStrokeWidth": 0,
   "tempoDefaultColor": "#000000",
   "tempoDefaultStrokeWidth": 0,
-  "dropCapDefaultFontFamily": "Athonite",
+  "dropCapDefaultFontFamily": "MgAgiaSofiaFixedSlav",
   "dropCapDefaultFontSize": 60,
   "dropCapDefaultFontWeight": "400",
   "dropCapDefaultFontStyle": "normal",
@@ -278,7 +278,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Κανὼν Ἀναστάσιμος</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Κανὼν Ἀναστάσιμος</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -333,7 +333,7 @@
    {
     "elementType": "DropCap",
     "content": "Ο",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -892,7 +892,7 @@
    {
     "elementType": "DropCap",
     "content": "Δ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -1014,7 +1014,7 @@
    {
     "elementType": "DropCap",
     "content": "Ο",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -1538,7 +1538,7 @@
    {
     "elementType": "DropCap",
     "content": "Δ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -1660,7 +1660,7 @@
    {
     "elementType": "DropCap",
     "content": "Ν",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -2189,7 +2189,7 @@
    {
     "elementType": "DropCap",
     "content": "Υ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -2301,7 +2301,7 @@
    {
     "elementType": "DropCap",
     "content": "Α",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -2815,7 +2815,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Κανὼν τῶν ἁγίων Προπατόρων.</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Κανὼν τῶν ἁγίων Προπατόρων.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -2856,7 +2856,7 @@
    {
     "elementType": "DropCap",
     "content": "Δ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -2954,7 +2954,7 @@
    {
     "elementType": "DropCap",
     "content": "Π",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -3228,7 +3228,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
-    "lyrics": "∆ε",
+    "lyrics": "Δε",
     "id": 439
    },
    {
@@ -3443,7 +3443,7 @@
    {
     "elementType": "DropCap",
     "content": "Δ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -3541,7 +3541,7 @@
    {
     "elementType": "DropCap",
     "content": "Α",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -4024,7 +4024,7 @@
    {
     "elementType": "DropCap",
     "content": "Δ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -4140,7 +4140,7 @@
    {
     "elementType": "DropCap",
     "content": "Τ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -4621,7 +4621,7 @@
    {
     "elementType": "DropCap",
     "content": "Κ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -4758,7 +4758,7 @@
    {
     "elementType": "DropCap",
     "content": "Ρ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -5238,7 +5238,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Κανὼν Ἀναστάσιμος</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Κανὼν Ἀναστάσιμος</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -5293,7 +5293,7 @@
    {
     "elementType": "DropCap",
     "content": "Ο",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -5553,7 +5553,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Petasti",
-    "lyrics": "∆ε",
+    "lyrics": "Δε",
     "id": 784
    },
    {
@@ -5677,7 +5677,7 @@
    {
     "elementType": "DropCap",
     "content": "Δ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -5799,7 +5799,7 @@
    {
     "elementType": "DropCap",
     "content": "Δ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -6175,7 +6175,7 @@
    {
     "elementType": "DropCap",
     "content": "Δ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -6297,7 +6297,7 @@
    {
     "elementType": "DropCap",
     "content": "Τ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -6661,7 +6661,7 @@
    {
     "elementType": "DropCap",
     "content": "Υ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -6773,7 +6773,7 @@
    {
     "elementType": "DropCap",
     "content": "Δ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -7031,7 +7031,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Petasti",
-    "lyrics": "∆ε",
+    "lyrics": "Δε",
     "id": 1005
    },
    {
@@ -7149,7 +7149,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Κανὼν τῶν ἁγίων Προπατόρων.</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Κανὼν τῶν ἁγίων Προπατόρων.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -7190,7 +7190,7 @@
    {
     "elementType": "DropCap",
     "content": "Δ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -7288,7 +7288,7 @@
    {
     "elementType": "DropCap",
     "content": "Α",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -7777,7 +7777,7 @@
    {
     "elementType": "DropCap",
     "content": "Δ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -7875,7 +7875,7 @@
    {
     "elementType": "DropCap",
     "content": "Σ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -8116,7 +8116,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
-    "lyrics": "∆ε",
+    "lyrics": "Δε",
     "id": 1161
    },
    {
@@ -8362,7 +8362,7 @@
    {
     "elementType": "DropCap",
     "content": "Δ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -8478,7 +8478,7 @@
    {
     "elementType": "DropCap",
     "content": "Ι",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -8985,7 +8985,7 @@
    {
     "elementType": "DropCap",
     "content": "Κ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -9122,7 +9122,7 @@
    {
     "elementType": "DropCap",
     "content": "Ν",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -9622,7 +9622,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">«</span></span><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ὁ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\"> τὰ ὕδατα πάλαι, νεύματι θείῳ, εἰς μίαν συναγωγὴν συναθροίσας, καὶ τεμὼν θάλασσαν Ἰσραηλίτῃ λαῷ, οὗτος ὁ Θεὸς ἡμῶν, δεδοξασμένος ὑπάρχει, αὐτῷ μόνῳ ᾄσωμεν, ὅτι δεδόξασται».</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Κανὼν Ἀναστάσιμος</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -9630,14 +9630,14 @@
     "modeChangePhysicalNote": "Pa",
     "modeChangeScale": "Diatonic",
     "modeChangeBpm": 120,
-    "height": 106,
+    "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
     "id": 1385
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα τῇ ἁγίᾳ ἀναστάσει σου, Κύριε.</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ᾨδὴ α΄. Ἦχος γ΄. Ὁ Εἱρμός.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -9652,7 +9652,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ὁ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\"> τὴν γῆν κατακρίνας, τῷ παραβάντι, ἱδρῶτος φέρειν καρπὸν τὰς ἀκάνθας, ἀκανθῶν στέφανον ἐκ παρανόμου χειρός, οὗτος ὁ Θεὸς ἡμῶν, σωματικῶς δεδεγμένος, τὴν κατάραν ἔλυσεν, ὅτι δεδόξασται.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">«</span></span><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ὁ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\"> τὰ ὕδατα πάλαι, νεύματι θείῳ, εἰς μίαν συναγωγὴν συναθροίσας, καὶ τεμὼν θάλασσαν Ἰσραηλίτῃ λαῷ, οὗτος ὁ Θεὸς ἡμῶν, δεδοξασμένος ὑπάρχει, αὐτῷ μόνῳ ᾄσωμεν, ὅτι δεδόξασται».</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -9682,7 +9682,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ν</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ικητὴς τροπαιοῦχος, κατὰ θανάτου, ὁ θάνατος δεδοικὼς ἀνεδείχθη· παθητὴν σάρκα γάρ, ἐμψυχωμένην λαβών, οὗτος ὁ Θεὸς ἡμῶν, καὶ συμπλακεὶς τῷ τυράννῳ, πάντας συνανέστησεν, ὅτι δεδόξασται.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ὁ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\"> τὴν γῆν κατακρίνας, τῷ παραβάντι, ἱδρῶτος φέρειν καρπὸν τὰς ἀκάνθας, ἀκανθῶν στέφανον ἐκ παρανόμου χειρός, οὗτος ὁ Θεὸς ἡμῶν, σωματικῶς δεδεγμένος, τὴν κατάραν ἔλυσεν, ὅτι δεδόξασται.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -9697,7 +9697,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ὑπεραγία Θεοτόκε, σῶσον ἡμᾶς.</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα τῇ ἁγίᾳ ἀναστάσει σου, Κύριε.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -9712,7 +9712,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἀ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ληθῆ Θεοτόκον, πάντα τὰ ἔθνη, δοξάζει σε τὴν ἀσπόρως τεκοῦσαν· ὑποδὺς μήτραν γὰρ ἡγιασμένην τὴν σήν, οὗτος ὁ Θεὸς ἡμῶν, τὸ καθ’ ἡμᾶς οὐσιώθη, καὶ Θεός καὶ ἄνθρωπος, ἐκ σοῦ γεγέννηται.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ν</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ικητὴς τροπαιοῦχος, κατὰ θανάτου, ὁ θάνατος δεδοικὼς ἀνεδείχθη· παθητὴν σάρκα γάρ, ἐμψυχωμένην λαβών, οὗτος ὁ Θεὸς ἡμῶν, καὶ συμπλακεὶς τῷ τυράννῳ, πάντας συνανέστησεν, ὅτι δεδόξασται.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -9727,7 +9727,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Κανὼν τῶν Ἁγίων Προπατόρων, οὗ ἡ Ἀκροστιχίς</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ὑπεραγία Θεοτόκε, σῶσον ἡμᾶς.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -9742,7 +9742,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἦχος α΄. Χριστὸς γεννᾶται, δοξάσατε.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἀ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ληθῆ Θεοτόκον, πάντα τὰ ἔθνη, δοξάζει σε τὴν ἀσπόρως τεκοῦσαν· ὑποδὺς μήτραν γὰρ ἡγιασμένην τὴν σήν, οὗτος ὁ Θεὸς ἡμῶν, τὸ καθ’ ἡμᾶς οὐσιώθη, καὶ Θεός καὶ ἄνθρωπος, ἐκ σοῦ γεγέννηται.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -9750,14 +9750,14 @@
     "modeChangePhysicalNote": "Pa",
     "modeChangeScale": "Diatonic",
     "modeChangeBpm": 120,
-    "height": 38,
+    "height": 106,
     "marginTop": 0,
     "marginBottom": 0,
     "id": 1393
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα σοι, ὁ Θεὸς ἡμῶν, δόξα σοι.</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Κανὼν τῶν Ἁγίων Προπατόρων, οὗ ἡ Ἀκροστιχίς</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -9772,7 +9772,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Π</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ατράσιν αἶνον προσάξωμεν, πρὸ Νόμου καὶ ἐν Νόμῳ ἐκλάμψασι, καὶ τὸν ἐκ Παρθένου λάμψαντα, Κύριον καὶ Δεσπότην, γνώμῃ ὀρθῇ, τεθεραπευκόσι, καὶ ἀδύτου φωτισμοῦ νῦν ἀπολαύουσιν.</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἦχος α΄. Χριστὸς γεννᾶται, δοξάσατε.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -9780,7 +9780,7 @@
     "modeChangePhysicalNote": "Pa",
     "modeChangeScale": "Diatonic",
     "modeChangeBpm": 120,
-    "height": 106,
+    "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
     "id": 1395
@@ -9802,7 +9802,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἀ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">δὰμ τὸν πρῶτον τιμήσωμεν, χειρὶ τετιμημένον τοῦ κτίσαντος, καὶ πάντων ἡμῶν Προπάτορα, ἤδη γεγενημένον, καὶ ἐν σκηναῖς, ταῖς ἐπουρανίαις, μετὰ πάντων ἐκλεκτῶν ἀναπαυόμενον.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Π</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ατράσιν αἶνον προσάξωμεν, πρὸ Νόμου καὶ ἐν Νόμῳ ἐκλάμψασι, καὶ τὸν ἐκ Παρθένου λάμψαντα, Κύριον καὶ Δεσπότην, γνώμῃ ὀρθῇ, τεθεραπευκόσι, καὶ ἀδύτου φωτισμοῦ νῦν ἀπολαύουσιν.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -9817,7 +9817,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα Πατρί...</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα σοι, ὁ Θεὸς ἡμῶν, δόξα σοι.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -9832,7 +9832,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Τ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ὸν Ἄβελ δῶρα προσάγοντα, ψυχῇ εὐγενεστάτῃ προσήκατο, ὁ πάντων Θεὸς καὶ Κύριος, τοῦτον δὲ μιαιφόνῳ, πάλαι χειρί, τεθανατωμένον, ἀνεκόμισε πρὸς φῶς ὡς θεῖον Μάρτυρα.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἀ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">δὰμ τὸν πρῶτον τιμήσωμεν, χειρὶ τετιμημένον τοῦ κτίσαντος, καὶ πάντων ἡμῶν Προπάτορα, ἤδη γεγενημένον, καὶ ἐν σκηναῖς, ταῖς ἐπουρανίαις, μετὰ πάντων ἐκλεκτῶν ἀναπαυόμενον.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -9847,7 +9847,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Καὶ νῦν...</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα Πατρί...</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -9862,7 +9862,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">°</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ητῶν ἐνθέων ἀκούσωμεν, βοώντων τοῦ Χριστοῦ τὴν ἀνάδειξιν· ἰδοὺ γὰρ Σπηλαίῳ τίκτεται, Κόρης ἐξ ἀπειράνδρου, οὗ τὸν φρικτόν, τόκον προμηνύει, Ἀστρολόγοις ὁ ἀστὴρ ἐπιφαινόμενος.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Τ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ὸν Ἄβελ δῶρα προσάγοντα, ψυχῇ εὐγενεστάτῃ προσήκατο, ὁ πάντων Θεὸς καὶ Κύριος, τοῦτον δὲ μιαιφόνῳ, πάλαι χειρί, τεθανατωμένον, ἀνεκόμισε πρὸς φῶς ὡς θεῖον Μάρτυρα.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -9877,7 +9877,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ᾨδὴ γ΄. Ὁ Εἱρμός.</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Καὶ νῦν...</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -9892,7 +9892,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">«</span></span><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ὁ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\"> ἐκ μὴ ὄντων τὰ πάντα παραγαγών, τῷ Λόγῳ κτιζόμενα, τελειούμενα Πνεύματι, Παντοκράτορ Δέσποτα, ἐν τῇ ἀγάπῃ τῇ σῇ στερέωσόν με».</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">°</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ητῶν ἐνθέων ἀκούσωμεν, βοώντων τοῦ Χριστοῦ τὴν ἀνάδειξιν· ἰδοὺ γὰρ Σπηλαίῳ τίκτεται, Κόρης ἐξ ἀπειράνδρου, οὗ τὸν φρικτόν, τόκον προμηνύει, Ἀστρολόγοις ὁ ἀστὴρ ἐπιφαινόμενος.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -9907,7 +9907,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα τῇ ἁγίᾳ ἀναστάσει σου, Κύριε.</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ᾨδὴ γ΄. Ὁ Εἱρμός.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -9922,7 +9922,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ιὰ Σταυροῦ σου ±σχύνθη ὁ ἀσεβής· εἰργάσατο βόθρον γάρ, ²ν ὀρύξας εἰσπέπτωκε, ταπεινῶν ὑψώθη δὲ Χριστέ, τὸ κέρας ἐν τῇ σῇ Ἀναστάσει.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">«</span></span><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ὁ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\"> ἐκ μὴ ὄντων τὰ πάντα παραγαγών, τῷ Λόγῳ κτιζόμενα, τελειούμενα Πνεύματι, Παντοκράτορ Δέσποτα, ἐν τῇ ἀγάπῃ τῇ σῇ στερέωσόν με».</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -9952,7 +9952,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Τ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ῆς εὐσεβείας τὸ κήρυγμα τῶν ἐθνῶν, ὡς ὕδωρ ἐκάλυψε τὰς θαλάσσας φιλάνθρωπε· ἀναστὰς ἐκ τάφου γάρ, τὸ τῆς Τριάδος ἀπεκάλυψας φέγγος.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ιὰ Σταυροῦ σου ±σχύνθη ὁ ἀσεβής· εἰργάσατο βόθρον γάρ, ²ν ὀρύξας εἰσπέπτωκε, ταπεινῶν ὑψώθη δὲ Χριστέ, τὸ κέρας ἐν τῇ σῇ Ἀναστάσει.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -9967,7 +9967,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ὑπεραγία Θεοτόκε, σῶσον ἡμᾶς.</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα τῇ ἁγίᾳ ἀναστάσει σου, Κύριε.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -9982,7 +9982,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">εδοξασμένα λελάληνται περὶ σοῦ, ἡ πόλις ἡ ἔμψυχος, τοῦ ἀεὶ βασιλεύοντος· διὰ σοῦ γὰρ Δέσποινα, τοῖς ἐπὶ γῆς Θεὸς συνανεστράφη.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Τ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ῆς εὐσεβείας τὸ κήρυγμα τῶν ἐθνῶν, ὡς ὕδωρ ἐκάλυψε τὰς θαλάσσας φιλάνθρωπε· ἀναστὰς ἐκ τάφου γάρ, τὸ τῆς Τριάδος ἀπεκάλυψας φέγγος.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -9997,7 +9997,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Τῶν Προπατόρων. Τῷ πρὸ τῶν αἰώνων.</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ὑπεραγία Θεοτόκε, σῶσον ἡμᾶς.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10012,22 +10012,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα σοι, ὁ Θεὸς ἡμῶν, δόξα σοι.</span></span></p>",
-    "contentBottom": "",
-    "contentLeft": "",
-    "contentRight": "",
-    "contentCenter": "",
-    "modeChangePhysicalNote": "Pa",
-    "modeChangeScale": "Diatonic",
-    "modeChangeBpm": 120,
-    "height": 38,
-    "marginTop": 0,
-    "marginBottom": 0,
-    "id": 1411
-   },
-   {
-    "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">³</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">δεται ἐν κόσμῳ, τὸ τοῦ Σὴθ πρὸς τὸν Κτίστην διάπυρον· ἐν γὰρ ἀμέμπτῳ πολιτείᾳ, καὶ ψυχῆς διαθέσει, αὐτὸν ὄντως ἐθεράπευσε, καὶ νῦν ἐν χώρᾳ τῶν ζώντων βοᾷ, ἅγιος εἶ Κύριε.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">εδοξασμένα λελάληνται περὶ σοῦ, ἡ πόλις ἡ ἔμψυχος, τοῦ ἀεὶ βασιλεύοντος· διὰ σοῦ γὰρ Δέσποινα, τοῖς ἐπὶ γῆς Θεὸς συνανεστράφη.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10036,6 +10021,21 @@
     "modeChangeScale": "Diatonic",
     "modeChangeBpm": 120,
     "height": 106,
+    "marginTop": 0,
+    "marginBottom": 0,
+    "id": 1411
+   },
+   {
+    "elementType": "RichTextBox",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Τῶν Προπατόρων. Τῷ πρὸ τῶν αἰώνων.</span></span></p>",
+    "contentBottom": "",
+    "contentLeft": "",
+    "contentRight": "",
+    "contentCenter": "",
+    "modeChangePhysicalNote": "Pa",
+    "modeChangeScale": "Diatonic",
+    "modeChangeBpm": 120,
+    "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
     "id": 1412
@@ -10057,7 +10057,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Σ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">τόματι καὶ γλώσσῃ, καὶ καρδίᾳ Ἐνὼς ὁ θαυμάσιος, ἐπικαλεῖσθαι θεοφρόνως, τὸν τῶν ὅλων Δεσπότην, Θεὸν ἤλπισεν ἐν πνεύματι, καὶ εὐαρέστως βιώσας ἐν γῇ, κλέος ἐπηνέγκατο.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">³</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">δεται ἐν κόσμῳ, τὸ τοῦ Σὴθ πρὸς τὸν Κτίστην διάπυρον· ἐν γὰρ ἀμέμπτῳ πολιτείᾳ, καὶ ψυχῆς διαθέσει, αὐτὸν ὄντως ἐθεράπευσε, καὶ νῦν ἐν χώρᾳ τῶν ζώντων βοᾷ, ἅγιος εἶ Κύριε.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10072,7 +10072,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα Πατρί...</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα σοι, ὁ Θεὸς ἡμῶν, δόξα σοι.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10087,7 +10087,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἱ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ερολογίαις, ἱεραῖς τὸν Ἐνὼχ μακαρίσωμεν· εὐαρεστήσας γὰρ Κυρίῳ, μετετέθη ἐν δόξῃ, ὀφθεὶς κρείττων καθὼς γέγραπται, θανάτου ο´α Θεοῦ πεφηνώς, δοῦλος γνησιώτατος.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Σ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">τόματι καὶ γλώσσῃ, καὶ καρδίᾳ Ἐνὼς ὁ θαυμάσιος, ἐπικαλεῖσθαι θεοφρόνως, τὸν τῶν ὅλων Δεσπότην, Θεὸν ἤλπισεν ἐν πνεύματι, καὶ εὐαρέστως βιώσας ἐν γῇ, κλέος ἐπηνέγκατο.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10102,7 +10102,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Καὶ νῦν...</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα Πατρί...</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10117,7 +10117,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ν</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ῦν ἡ προσδοκία, τῶν Ἐθνῶν ἐκ Παρθένου προέρχεται, καὶ Βηθλεὲμ τὴν κεκλεισμένην, ὑπανοίγει προσφόρως, Ἐδὲμ Λόγον σωματούμενον, εἰσδεδεγμένη καὶ φάτνῃ σαρκί, ἐπανακλινόμενον.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἱ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ερολογίαις, ἱεραῖς τὸν Ἐνὼχ μακαρίσωμεν· εὐαρεστήσας γὰρ Κυρίῳ, μετετέθη ἐν δόξῃ, ὀφθεὶς κρείττων καθὼς γέγραπται, θανάτου ο´α Θεοῦ πεφηνώς, δοῦλος γνησιώτατος.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10132,7 +10132,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἡ Ὑπακοή. Ἦχος β΄.</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Καὶ νῦν...</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10147,7 +10147,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ε</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ἰς δρόσον τοῖς Παισί, τὸ πῦρ μετεβάλλετο, ὁ θρῆνος εἰς χαράν, ταῖς Γυναιξὶν ἐνηλλάττετο· Ἄγγελος γάρ, ἐν ἀμφοτέροις διηκόνει τοῖς θαύμασι, τοῖς μέν, εἰς ἀνάπαυσιν μεταποιήσας τὴν κάμινον, ταῖς δέ, τὴν ἀνάστασιν καταμηνύσας τριήμερον, ὁ ἀρχηγὸς τῆς ζωῆς ἡμῶν, Κύριε δόξα σοι.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ν</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ῦν ἡ προσδοκία, τῶν Ἐθνῶν ἐκ Παρθένου προέρχεται, καὶ Βηθλεὲμ τὴν κεκλεισμένην, ὑπανοίγει προσφόρως, Ἐδὲμ Λόγον σωματούμενον, εἰσδεδεγμένη καὶ φάτνῃ σαρκί, ἐπανακλινόμενον.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10155,14 +10155,14 @@
     "modeChangePhysicalNote": "Pa",
     "modeChangeScale": "Diatonic",
     "modeChangeBpm": 120,
-    "height": 174,
+    "height": 106,
     "marginTop": 0,
     "marginBottom": 0,
     "id": 1420
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Κοντάκιον. Ἦχος γ΄.</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἡ Ὑπακοή. Ἦχος β΄.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10177,7 +10177,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἐ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ξανέστης σήμερον, ἀπὸ τοῦ τάφου Οἰκτίρμον, καὶ ἡμᾶς ἐξήγαγες, ἐκ τῶν πυλῶν τοῦ θανάτου, σήμερον Ἀδὰμ χορεύει, καὶ χαίρει Εὔα, ἅμα δέ, καὶ οἱ Προφῆται, σὺν Πατριάρχαις, ἀνυμνοῦσιν ἀκαταπαύστως, τὸ θεῖον κράτος τῆς ἐξουσίας σου.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ε</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ἰς δρόσον τοῖς Παισί, τὸ πῦρ μετεβάλλετο, ὁ θρῆνος εἰς χαράν, ταῖς Γυναιξὶν ἐνηλλάττετο· Ἄγγελος γάρ, ἐν ἀμφοτέροις διηκόνει τοῖς θαύμασι, τοῖς μέν, εἰς ἀνάπαυσιν μεταποιήσας τὴν κάμινον, ταῖς δέ, τὴν ἀνάστασιν καταμηνύσας τριήμερον, ὁ ἀρχηγὸς τῆς ζωῆς ἡμῶν, Κύριε δόξα σοι.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10185,14 +10185,14 @@
     "modeChangePhysicalNote": "Pa",
     "modeChangeScale": "Diatonic",
     "modeChangeBpm": 120,
-    "height": 140,
+    "height": 174,
     "marginTop": 0,
     "marginBottom": 0,
     "id": 1422
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ὁ Οἶκος</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Κοντάκιον. Ἦχος γ΄.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10207,7 +10207,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ὁ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\"> οὐρανὸς καὶ ἡ γῆ σήμερον χορευέτωσαν, καὶ Χριστὸν τὸν Θεὸν ὁμοφρόνως ὑμνείτωσαν, ὅτι τοὺς δεσμίους ἐκ τῶν τάφων ἀνέστησε. Συγχαίρει πᾶσα ἡ κτίσις, προσφέρουσα ἐπάξια ᾄσματα, τῷ πάντων Κτίστῃ καὶ Λυτρωτῇ ἡμῶν, ὅτι τοὺς βροτοὺς ἐξ ᾅδου σήμερον, ὡς Ζωοδότης συνανελκύσας, πρὸς οὐρανοὺς συνανυψοῖ, καὶ καταράσσει τοῦ ἐχθροῦ τὰς ἐπάρσεις, καὶ πύλας τοῦ ᾅδου διαθλάττει, τῷ θείῳ κράτει τῆς ἐξουσίας αὐτοῦ.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἐ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ξανέστης σήμερον, ἀπὸ τοῦ τάφου Οἰκτίρμον, καὶ ἡμᾶς ἐξήγαγες, ἐκ τῶν πυλῶν τοῦ θανάτου, σήμερον Ἀδὰμ χορεύει, καὶ χαίρει Εὔα, ἅμα δέ, καὶ οἱ Προφῆται, σὺν Πατριάρχαις, ἀνυμνοῦσιν ἀκαταπαύστως, τὸ θεῖον κράτος τῆς ἐξουσίας σου.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10215,14 +10215,14 @@
     "modeChangePhysicalNote": "Pa",
     "modeChangeScale": "Diatonic",
     "modeChangeBpm": 120,
-    "height": 242,
+    "height": 140,
     "marginTop": 0,
     "marginBottom": 0,
     "id": 1424
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ᾨδὴ δ΄. Ὁ Εἱρμός.</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ὁ Οἶκος</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10237,7 +10237,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">«</span></span><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἔ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">θου πρὸς ἡμᾶς, κραταιὰν ἀγάπησιν Κύριε· τὸν μονογενῆ γάρ σου Υἱόν, ὑπὲρ ἡμῶν εἰς θάνατον δέδωκας· διό σοι κραυγάζομεν, εὐχαριστοῦντες· Δόξα τῇ δυνάμει σου Κύριε».</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ὁ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\"> οὐρανὸς καὶ ἡ γῆ σήμερον χορευέτωσαν, καὶ Χριστὸν τὸν Θεὸν ὁμοφρόνως ὑμνείτωσαν, ὅτι τοὺς δεσμίους ἐκ τῶν τάφων ἀνέστησε. Συγχαίρει πᾶσα ἡ κτίσις, προσφέρουσα ἐπάξια ᾄσματα, τῷ πάντων Κτίστῃ καὶ Λυτρωτῇ ἡμῶν, ὅτι τοὺς βροτοὺς ἐξ ᾅδου σήμερον, ὡς Ζωοδότης συνανελκύσας, πρὸς οὐρανοὺς συνανυψοῖ, καὶ καταράσσει τοῦ ἐχθροῦ τὰς ἐπάρσεις, καὶ πύλας τοῦ ᾅδου διαθλάττει, τῷ θείῳ κράτει τῆς ἐξουσίας αὐτοῦ.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10245,14 +10245,14 @@
     "modeChangePhysicalNote": "Pa",
     "modeChangeScale": "Diatonic",
     "modeChangeBpm": 120,
-    "height": 106,
+    "height": 242,
     "marginTop": 0,
     "marginBottom": 0,
     "id": 1426
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα τῇ ἁγίᾳ ἀναστάσει σου, Κύριε.</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ᾨδὴ δ΄. Ὁ Εἱρμός.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10267,7 +10267,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Σ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">τίγματα Χριστέ, συμπαθῶς καὶ μώλωπας ἤνεγκας, ὕβριν ῥαπισμάτων καρτερῶν, καὶ μακροθύμως φέρων ἐμπτύσματα, δι’ ὧν κατειργάσω μοι τὴν σωτηρίαν· Δόξα τῇ δυνάμει σου Κύριε.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">«</span></span><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἔ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">θου πρὸς ἡμᾶς, κραταιὰν ἀγάπησιν Κύριε· τὸν μονογενῆ γάρ σου Υἱόν, ὑπὲρ ἡμῶν εἰς θάνατον δέδωκας· διό σοι κραυγάζομεν, εὐχαριστοῦντες· Δόξα τῇ δυνάμει σου Κύριε».</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10297,7 +10297,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Σ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ώματι θνητῷ, ἡ ζωὴ θανάτῳ ὡμίλησας, τῆς ταλαιπωρίας τῶν πτωχῶν, καὶ στεναγμοῦ πενήτων σου ἕνεκεν, καὶ φθείρας τὸν φθείραντα δεδοξασμένε, πάντας συνανέστησας, μόνε φιλάνθρωπε.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Σ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">τίγματα Χριστέ, συμπαθῶς καὶ μώλωπας ἤνεγκας, ὕβριν ῥαπισμάτων καρτερῶν, καὶ μακροθύμως φέρων ἐμπτύσματα, δι’ ὧν κατειργάσω μοι τὴν σωτηρίαν· Δόξα τῇ δυνάμει σου Κύριε.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10312,7 +10312,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ὑπεραγία Θεοτόκε, σῶσον ἡμᾶς.</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα τῇ ἁγίᾳ ἀναστάσει σου, Κύριε.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10327,7 +10327,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Μ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">νήσθητι Χριστέ, ·ς ἐκτήσω ποίμνης τῷ πάθει σου, τῆς δεδοξασμένης σου Μητρός, τὰς συμπαθεῖς ἐντεύξεις δεξάμενος, καὶ ἐπισκεψάμενος, κεκακωμένην ῥῦσαι, τῇ δυνάμει σου Κύριε.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Σ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ώματι θνητῷ, ἡ ζωὴ θανάτῳ ὡμίλησας, τῆς ταλαιπωρίας τῶν πτωχῶν, καὶ στεναγμοῦ πενήτων σου ἕνεκεν, καὶ φθείρας τὸν φθείραντα δεδοξασμένε, πάντας συνανέστησας, μόνε φιλάνθρωπε.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10342,7 +10342,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Τῶν Προπατόρων. °άβδος ἐκ τῆς ῥίζης.</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ὑπεραγία Θεοτόκε, σῶσον ἡμᾶς.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10357,7 +10357,22 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα σοι, ὁ Θεὸς ἡμῶν, δόξα σοι.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Μ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">νήσθητι Χριστέ, ·ς ἐκτήσω ποίμνης τῷ πάθει σου, τῆς δεδοξασμένης σου Μητρός, τὰς συμπαθεῖς ἐντεύξεις δεξάμενος, καὶ ἐπισκεψάμενος, κεκακωμένην ῥῦσαι, τῇ δυνάμει σου Κύριε.</span></span></p>",
+    "contentBottom": "",
+    "contentLeft": "",
+    "contentRight": "",
+    "contentCenter": "",
+    "modeChangePhysicalNote": "Pa",
+    "modeChangeScale": "Diatonic",
+    "modeChangeBpm": 120,
+    "height": 106,
+    "marginTop": 0,
+    "marginBottom": 0,
+    "id": 1434
+   },
+   {
+    "elementType": "RichTextBox",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Τῶν Προπατόρων. °άβδος ἐκ τῆς ῥίζης.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10366,21 +10381,6 @@
     "modeChangeScale": "Diatonic",
     "modeChangeBpm": 120,
     "height": 38,
-    "marginTop": 0,
-    "marginBottom": 0,
-    "id": 1434
-   },
-   {
-    "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Α</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ἶνον προσαγάγωμεν Θεῷ, τιμῶντες μελῳδήμασι, Νῶε τὸν ὄντως ὄντα δίκαιον· ἐν πάσαις γὰρ ἐντολαῖς, θείαις καλλυνόμενος, ὤφθη τῷ Χριστῷ εὐαρεστήσας, ᾧ μελῳδοῦμεν πιστῶς· Δόξα τῇ δυνάμει σου Κύριε.</span></span></p>",
-    "contentBottom": "",
-    "contentLeft": "",
-    "contentRight": "",
-    "contentCenter": "",
-    "modeChangePhysicalNote": "Pa",
-    "modeChangeScale": "Diatonic",
-    "modeChangeBpm": 120,
-    "height": 140,
     "marginTop": 0,
     "marginBottom": 0,
     "id": 1435
@@ -10402,7 +10402,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἰ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">δών σου Θεὸς τὸ εὐγενές, τῆς γνώμης τὸ ἀκέραιον, καὶ κατὰ πάντα Νῶε τέλειον, δευτέρου κόσμου σαφῶς, ἀρχηγὸν σε δείκνυσι, σώσαντα αὐτῷ παντὸς ἐκ γένους, κατακλυσμοῦ αἰσθητοῦ, σπέρμα, ὡς αὐτὸς διετάξατο.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Α</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ἶνον προσαγάγωμεν Θεῷ, τιμῶντες μελῳδήμασι, Νῶε τὸν ὄντως ὄντα δίκαιον· ἐν πάσαις γὰρ ἐντολαῖς, θείαις καλλυνόμενος, ὤφθη τῷ Χριστῷ εὐαρεστήσας, ᾧ μελῳδοῦμεν πιστῶς· Δόξα τῇ δυνάμει σου Κύριε.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10432,7 +10432,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ν</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ῶε τὸν φυλάξαντα Θεοῦ, τὸν νόμον ἀπαράτρωτον, καὶ εὑρεθέντα τότε δίκαιον, τῇ γενεᾷ ἑαυτοῦ, καὶ ξυλίνῃ σώσαντα, πάλαι Κιβωτῷ ἀλόγων γένη, προστάξει παντουργικῇ, ὕμνοις εὐσεβῶς μακαρίσωμεν.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἰ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">δών σου Θεὸς τὸ εὐγενές, τῆς γνώμης τὸ ἀκέραιον, καὶ κατὰ πάντα Νῶε τέλειον, δευτέρου κόσμου σαφῶς, ἀρχηγὸν σε δείκνυσι, σώσαντα αὐτῷ παντὸς ἐκ γένους, κατακλυσμοῦ αἰσθητοῦ, σπέρμα, ὡς αὐτὸς διετάξατο.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10447,7 +10447,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα Πατρί...</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα σοι, ὁ Θεὸς ἡμῶν, δόξα σοι.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10462,7 +10462,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ο</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ἶνον κατανύξεως ἡμῖν, πηγάζει τοῖς τιμῶσί σε, Νῶε μακάριε ἡ μνήμη σου, εὐφραίνουσα καὶ ψυχάς, καὶ καρδίας πάντοτε, τῶν εἰλικρινῶς μακαριζόντων, τοὺς τρόπους σου τοὺς σεμνούς, καὶ τὴν πολιτείαν τὴν ἔνθεον.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ν</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ῶε τὸν φυλάξαντα Θεοῦ, τὸν νόμον ἀπαράτρωτον, καὶ εὑρεθέντα τότε δίκαιον, τῇ γενεᾷ ἑαυτοῦ, καὶ ξυλίνῃ σώσαντα, πάλαι Κιβωτῷ ἀλόγων γένη, προστάξει παντουργικῇ, ὕμνοις εὐσεβῶς μακαρίσωμεν.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10477,7 +10477,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Καὶ νῦν...</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα Πατρί...</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10492,7 +10492,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ν</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ῦν ἡ ἀπολύτρωσις ἡμῶν, ἐν φάτνῃ ἀνακλίνεται, καὶ σπαργανοῦται ὥσπερ νήπιον, καὶ Μάγοι ἀνατολῶν, Βασιλεῖς ἀφίκοντο, τοῦτον ὡς Θεὸν καὶ Βασιλέα, τεχθέντα ἐπὶ τῆς γῆς, βλέψαι καὶ λατρεῦσαι σὺν δώροις πιστῶς.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ο</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ἶνον κατανύξεως ἡμῖν, πηγάζει τοῖς τιμῶσί σε, Νῶε μακάριε ἡ μνήμη σου, εὐφραίνουσα καὶ ψυχάς, καὶ καρδίας πάντοτε, τῶν εἰλικρινῶς μακαριζόντων, τοὺς τρόπους σου τοὺς σεμνούς, καὶ τὴν πολιτείαν τὴν ἔνθεον.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10507,7 +10507,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ᾨδὴ ε΄. Ὁ Εἱρμός.</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Καὶ νῦν...</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10522,7 +10522,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">«</span></span><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Π</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ρὸς σὲ ὀρθρίζω, τὸν τοῦ παντὸς Δημιουργόν, τὴν ὑπερέχουσαν πάντα νοῦν εἰρήνην, διότι φῶς τὰ προστάγματά σου, ἐν ο´ς με καθοδήγησον».</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ν</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ῦν ἡ ἀπολύτρωσις ἡμῶν, ἐν φάτνῃ ἀνακλίνεται, καὶ σπαργανοῦται ὥσπερ νήπιον, καὶ Μάγοι ἀνατολῶν, Βασιλεῖς ἀφίκοντο, τοῦτον ὡς Θεὸν καὶ Βασιλέα, τεχθέντα ἐπὶ τῆς γῆς, βλέψαι καὶ λατρεῦσαι σὺν δώροις πιστῶς.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10530,14 +10530,14 @@
     "modeChangePhysicalNote": "Pa",
     "modeChangeScale": "Diatonic",
     "modeChangeBpm": 120,
-    "height": 106,
+    "height": 140,
     "marginTop": 0,
     "marginBottom": 0,
     "id": 1445
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα τῇ ἁγίᾳ ἀναστάσει σου, Κύριε.</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ᾨδὴ ε΄. Ὁ Εἱρμός.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10552,7 +10552,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Κ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ριτῇ ἀδίκῳ, ἑβραίων φθόνῳ προδοθεὶς ὁ παντεπόπτης, καὶ ἅπασαν δικαίως, κρίνων τὴν γῆν, τὸν Ἀδὰμ τῆς πάλαι, ἐῤῥύσω κατακρίσεως.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">«</span></span><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Π</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ρὸς σὲ ὀρθρίζω, τὸν τοῦ παντὸς Δημιουργόν, τὴν ὑπερέχουσαν πάντα νοῦν εἰρήνην, διότι φῶς τὰ προστάγματά σου, ἐν ο´ς με καθοδήγησον».</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10582,7 +10582,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Τ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ὴν σὴν εἰρήνην, ταῖς Ἐκκλησίαις σου Χριστέ, τῇ ἀηττήτῳ δυνάμει τοῦ Σταυροῦ σου, ὁ ἐκ νεκρῶν ἀναστὰς παράσχου, καὶ σῶσον τὰς ψυχὰς ἡμῶν.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Κ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ριτῇ ἀδίκῳ, ἑβραίων φθόνῳ προδοθεὶς ὁ παντεπόπτης, καὶ ἅπασαν δικαίως, κρίνων τὴν γῆν, τὸν Ἀδὰμ τῆς πάλαι, ἐῤῥύσω κατακρίσεως.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10597,7 +10597,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ὑπεραγία Θεοτόκε, σῶσον ἡμᾶς.</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα τῇ ἁγίᾳ ἀναστάσει σου, Κύριε.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10612,7 +10612,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Σ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">κηνὴ ἁγία, καὶ πλατυτέρα οὐρανῶν, ὡς τὸν ἐν πάσῃ ἀχώρητον τῇ κτίσει, Λόγον Θεοῦ δεξαμένη, μόνη ἐδείχθης Ἀειπάρθενος.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Τ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ὴν σὴν εἰρήνην, ταῖς Ἐκκλησίαις σου Χριστέ, τῇ ἀηττήτῳ δυνάμει τοῦ Σταυροῦ σου, ὁ ἐκ νεκρῶν ἀναστὰς παράσχου, καὶ σῶσον τὰς ψυχὰς ἡμῶν.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10620,14 +10620,14 @@
     "modeChangePhysicalNote": "Pa",
     "modeChangeScale": "Diatonic",
     "modeChangeBpm": 120,
-    "height": 72,
+    "height": 106,
     "marginTop": 0,
     "marginBottom": 0,
     "id": 1451
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Τῶν Προπατόρων. Θεὸς ὢν εἰρήνης.</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ὑπεραγία Θεοτόκε, σῶσον ἡμᾶς.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10642,7 +10642,22 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα σοι, ὁ Θεὸς ἡμῶν, δόξα σοι.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Σ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">κηνὴ ἁγία, καὶ πλατυτέρα οὐρανῶν, ὡς τὸν ἐν πάσῃ ἀχώρητον τῇ κτίσει, Λόγον Θεοῦ δεξαμένη, μόνη ἐδείχθης Ἀειπάρθενος.</span></span></p>",
+    "contentBottom": "",
+    "contentLeft": "",
+    "contentRight": "",
+    "contentCenter": "",
+    "modeChangePhysicalNote": "Pa",
+    "modeChangeScale": "Diatonic",
+    "modeChangeBpm": 120,
+    "height": 72,
+    "marginTop": 0,
+    "marginBottom": 0,
+    "id": 1453
+   },
+   {
+    "elementType": "RichTextBox",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Τῶν Προπατόρων. Θεὸς ὢν εἰρήνης.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10651,21 +10666,6 @@
     "modeChangeScale": "Diatonic",
     "modeChangeBpm": 120,
     "height": 38,
-    "marginTop": 0,
-    "marginBottom": 0,
-    "id": 1453
-   },
-   {
-    "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἐ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">παίνοις τιμάσθω, ἐνθέοις ὁ Σήμ, πατρικὴν εὐλογίαν καρπούμενος, καὶ ἔναντι εὐάρεστος, δεικνύμενος Θεοῦ, καὶ τοῖς τῶν Προπατόρων, χοροῖς κατειλεγμένος, καὶ ἐν χώρᾳ τῶν ζώντων, περιχαρῶς ἀναπαυόμενος.</span></span></p>",
-    "contentBottom": "",
-    "contentLeft": "",
-    "contentRight": "",
-    "contentCenter": "",
-    "modeChangePhysicalNote": "Pa",
-    "modeChangeScale": "Diatonic",
-    "modeChangeBpm": 120,
-    "height": 140,
     "marginTop": 0,
     "marginBottom": 0,
     "id": 1454
@@ -10687,7 +10687,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἰ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">δεῖν ἠξιώθη, ὡς φίλος Θεοῦ, Ἀβραὰμ τὴν ἡμέραν τοῦ Κτίστου αὐτοῦ, καὶ ἔμπλεως ἐγένετο, χαρᾶς Πνευματικῆς· τοῦτον οὖν διανοίας, εὐθύτητι τιμῶντες, μακαρίσωμεν πάντες, ὡς τοῦ Θεοῦ πιστὸν θεράποντα.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἐ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">παίνοις τιμάσθω, ἐνθέοις ὁ Σήμ, πατρικὴν εὐλογίαν καρπούμενος, καὶ ἔναντι εὐάρεστος, δεικνύμενος Θεοῦ, καὶ τοῖς τῶν Προπατόρων, χοροῖς κατειλεγμένος, καὶ ἐν χώρᾳ τῶν ζώντων, περιχαρῶς ἀναπαυόμενος.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10702,7 +10702,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα Πατρί...</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα σοι, ὁ Θεὸς ἡμῶν, δόξα σοι.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10717,7 +10717,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Κ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ατεῖδες ὡς θέμις, ἀνθρώπῳ ἰδεῖν, τὴν Τριάδα, καὶ ταύτην ἐξένισας, ὡς φίλος γνησιώτατος, παμμάκαρ Ἀβραάμ· ὅθεν μισθὸν κομίζῃ, τῆς ξένης ξεναγίας τὸ γενέσθαι ἀπείρων, Ἐθνῶν Πατὴρ διὰ τῆς πίστεως.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἰ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">δεῖν ἠξιώθη, ὡς φίλος Θεοῦ, Ἀβραὰμ τὴν ἡμέραν τοῦ Κτίστου αὐτοῦ, καὶ ἔμπλεως ἐγένετο, χαρᾶς Πνευματικῆς· τοῦτον οὖν διανοίας, εὐθύτητι τιμῶντες, μακαρίσωμεν πάντες, ὡς τοῦ Θεοῦ πιστὸν θεράποντα.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10732,7 +10732,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Καὶ νῦν...</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα Πατρί...</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10747,7 +10747,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ὁ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\"> Πλήρης κενοῦται, σαρκὶ δι’ ἡμᾶς, καὶ ἀρχὴν ὁ προάναρχος δέχεται, πτωχεύει δὲ ὁ πλούσιος, καὶ Λόγος ὢν Θεοῦ, ἐν φάτνῃ τῶν ἀλόγων, προσκλίνεται ὡς βρέφος, τὴν ἀνάπλασιν πάντων, τῶν ἀπ’ αἰῶνος ἐργαζόμενος.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Κ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ατεῖδες ὡς θέμις, ἀνθρώπῳ ἰδεῖν, τὴν Τριάδα, καὶ ταύτην ἐξένισας, ὡς φίλος γνησιώτατος, παμμάκαρ Ἀβραάμ· ὅθεν μισθὸν κομίζῃ, τῆς ξένης ξεναγίας τὸ γενέσθαι ἀπείρων, Ἐθνῶν Πατὴρ διὰ τῆς πίστεως.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10762,7 +10762,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ᾨδὴ ΄. Ὁ Εἱρμός.</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Καὶ νῦν...</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10777,7 +10777,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">«</span></span><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἄ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">βυσσος ἐσχάτη ἁμαρτιῶν ἐκύκλωσέ με, καὶ ἐκλείπει τὸ πνεῦμά μου, ἀλλ’ ἐκτείνας Δέσποτα, σὸν ὑψηλὸν βραχίονα, ὡς τὸν Πέτρον με, κυβερνῆτα διάσωσον».</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ὁ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\"> Πλήρης κενοῦται, σαρκὶ δι’ ἡμᾶς, καὶ ἀρχὴν ὁ προάναρχος δέχεται, πτωχεύει δὲ ὁ πλούσιος, καὶ Λόγος ὢν Θεοῦ, ἐν φάτνῃ τῶν ἀλόγων, προσκλίνεται ὡς βρέφος, τὴν ἀνάπλασιν πάντων, τῶν ἀπ’ αἰῶνος ἐργαζόμενος.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10785,14 +10785,14 @@
     "modeChangePhysicalNote": "Pa",
     "modeChangeScale": "Diatonic",
     "modeChangeBpm": 120,
-    "height": 106,
+    "height": 140,
     "marginTop": 0,
     "marginBottom": 0,
     "id": 1462
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα τῇ ἁγίᾳ ἀναστάσει σου, Κύριε.</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ᾨδὴ ΄. Ὁ Εἱρμός.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10807,7 +10807,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἄ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">βυσσος ἐλέους καὶ οἰκτιρμῶν, ἐκύκλωσέ με, τῇ εὐσπλάγχνῳ καθόδῳ σου· σαρκωθεὶς γὰρ Δέσποτα, καὶ γεγονὼς ἐν δούλου μορφῇ, ἐθεούργησας, καὶ σεαυτῷ συνεδόξασας.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">«</span></span><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἄ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">βυσσος ἐσχάτη ἁμαρτιῶν ἐκύκλωσέ με, καὶ ἐκλείπει τὸ πνεῦμά μου, ἀλλ’ ἐκτείνας Δέσποτα, σὸν ὑψηλὸν βραχίονα, ὡς τὸν Πέτρον με, κυβερνῆτα διάσωσον».</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10837,7 +10837,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ν</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">έκρωσιν ὑπέστη ὁ νεκρωτής, τὸν νεκρωθέντα ζωωθέντα θεώμενος, τῆς σῆς Ἀναστάσεως, ταῦτα Χριστὲ τὰ σύμβολα, καὶ τοῦ Πάθους σου, τοῦ ἀχράντου τὰ ἔπαθλα.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἄ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">βυσσος ἐλέους καὶ οἰκτιρμῶν, ἐκύκλωσέ με, τῇ εὐσπλάγχνῳ καθόδῳ σου· σαρκωθεὶς γὰρ Δέσποτα, καὶ γεγονὼς ἐν δούλου μορφῇ, ἐθεούργησας, καὶ σεαυτῷ συνεδόξασας.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10852,7 +10852,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ὑπεραγία Θεοτόκε, σῶσον ἡμᾶς.</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα τῇ ἁγίᾳ ἀναστάσει σου, Κύριε.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10867,7 +10867,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Π</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">άναγνε ἡ μόνη τῷ πλαστουργῷ, καὶ τοῖς ἀνθρώποις, ὑπὲρ νοῦν μεσιτεύσασα, τὸν Υἱόν σου ἵλεων, τοῖς ἐπταικόσι δούλοις σου, καὶ ὑπέρμαχον, χρηματίσαι δυσώπησον.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ν</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">έκρωσιν ὑπέστη ὁ νεκρωτής, τὸν νεκρωθέντα ζωωθέντα θεώμενος, τῆς σῆς Ἀναστάσεως, ταῦτα Χριστὲ τὰ σύμβολα, καὶ τοῦ Πάθους σου, τοῦ ἀχράντου τὰ ἔπαθλα.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10882,7 +10882,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Τῶν Προπατόρων. Σπλάγχνων Ἰωνᾶν.</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ὑπεραγία Θεοτόκε, σῶσον ἡμᾶς.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10897,7 +10897,22 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα σοι, ὁ Θεὸς ἡμῶν, δόξα σοι.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Π</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">άναγνε ἡ μόνη τῷ πλαστουργῷ, καὶ τοῖς ἀνθρώποις, ὑπὲρ νοῦν μεσιτεύσασα, τὸν Υἱόν σου ἵλεων, τοῖς ἐπταικόσι δούλοις σου, καὶ ὑπέρμαχον, χρηματίσαι δυσώπησον.</span></span></p>",
+    "contentBottom": "",
+    "contentLeft": "",
+    "contentRight": "",
+    "contentCenter": "",
+    "modeChangePhysicalNote": "Pa",
+    "modeChangeScale": "Diatonic",
+    "modeChangeBpm": 120,
+    "height": 106,
+    "marginTop": 0,
+    "marginBottom": 0,
+    "id": 1470
+   },
+   {
+    "elementType": "RichTextBox",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Τῶν Προπατόρων. Σπλάγχνων Ἰωνᾶν.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10906,21 +10921,6 @@
     "modeChangeScale": "Diatonic",
     "modeChangeBpm": 120,
     "height": 38,
-    "marginTop": 0,
-    "marginBottom": 0,
-    "id": 1470
-   },
-   {
-    "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Τ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ύπωσις Χριστοῦ, τοῦ πάθους γεγένησαι, σαφῶς Ἰσαὰκ μακαριώτατε, ἀναγόμενος, πατρικῇ εὐπειθείᾳ τοῦ θύεσθαι· διὰ τοῦτο μεμακάρισαι, καὶ φίλος Θεοῦ, ὤφθης ὄντως γνησιώτατος, μετὰ πάντων Δικαίων σκηνούμενος.</span></span></p>",
-    "contentBottom": "",
-    "contentLeft": "",
-    "contentRight": "",
-    "contentCenter": "",
-    "modeChangePhysicalNote": "Pa",
-    "modeChangeScale": "Diatonic",
-    "modeChangeBpm": 120,
-    "height": 140,
     "marginTop": 0,
     "marginBottom": 0,
     "id": 1471
@@ -10942,7 +10942,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">¼</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">φθη Ἰακώβ, θεράπων πιστότατος, τοῦ πάντων Θεοῦ· ὅθεν ἐπάλαισε, μετ’ Ἀγγέλου νοῦς, καθορῶν τὸν Θεὸν μετωνόμασται· καὶ καθεύδων θείαν κλίμακα τεθέαται, ½περ Θεὸς ἐπεστήρικτο, ὁ σαρκὶ προσπλακεὶς ἀγαθότητι.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Τ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ύπωσις Χριστοῦ, τοῦ πάθους γεγένησαι, σαφῶς Ἰσαὰκ μακαριώτατε, ἀναγόμενος, πατρικῇ εὐπειθείᾳ τοῦ θύεσθαι· διὰ τοῦτο μεμακάρισαι, καὶ φίλος Θεοῦ, ὤφθης ὄντως γνησιώτατος, μετὰ πάντων Δικαίων σκηνούμενος.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10957,7 +10957,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα Πατρί...</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα σοι, ὁ Θεὸς ἡμῶν, δόξα σοι.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10972,7 +10972,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Σ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">τέργων Ἰωσήφ, πατρὸς τὴν εὐπείθειαν, ἐν λάκκῳ βληθείς, προσαπεμπόληται, εἰς προτύπωσιν, τοῦ τυθέντος ἐν λάκκῳ βληθέντος Χριστοῦ, σιτοδότης τε Αἰγύπτου ἐχρημάτισε, σώφρων γεγονὼς καὶ δίκαιος, Βασιλεύς τε παθῶν ἀληθέστατος.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">¼</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">φθη Ἰακώβ, θεράπων πιστότατος, τοῦ πάντων Θεοῦ· ὅθεν ἐπάλαισε, μετ’ Ἀγγέλου νοῦς, καθορῶν τὸν Θεὸν μετωνόμασται· καὶ καθεύδων θείαν κλίμακα τεθέαται, ½περ Θεὸς ἐπεστήρικτο, ὁ σαρκὶ προσπλακεὶς ἀγαθότητι.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -10987,7 +10987,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Καὶ νῦν...</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα Πατρί...</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -11002,7 +11002,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ν</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">έον ἐπὶ γῆς, παιδίον γνωρίζεται, ὁ ὢν σὺν Πατρὶ ἀεὶ καὶ Πνεύματι, σπαργανοῦται δέ, ὁ τὴν γῆν σπαργανώσας ὁμίχλῃ σαφῶς, καὶ ἐν φάτνῃ τῶν ἀλόγων ἀνακέκλιται· τούτου νῦν προεορτάσωμεν, γεγηθότες τὴν ἄσπορον γέννησιν.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Σ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">τέργων Ἰωσήφ, πατρὸς τὴν εὐπείθειαν, ἐν λάκκῳ βληθείς, προσαπεμπόληται, εἰς προτύπωσιν, τοῦ τυθέντος ἐν λάκκῳ βληθέντος Χριστοῦ, σιτοδότης τε Αἰγύπτου ἐχρημάτισε, σώφρων γεγονὼς καὶ δίκαιος, Βασιλεύς τε παθῶν ἀληθέστατος.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -11017,7 +11017,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Κοντάκιον. Ἦχος β΄. Αὐτόμελον.</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Καὶ νῦν...</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -11032,7 +11032,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Χ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ειρόγραφον εἰκόνα μὴ σεβασθέντες, ἀλλ’ ἀγράφῳ οὐσίᾳ θωρακισθέντες τρισμακάριοι, ἐν τῷ σκάμματι τοῦ πυρὸς ἐδοξάσθητε, ἐν μέσῳ δὲ φλογὸς ἀνυποστάτου ἱστάμενοι, Θεὸν ἐπεκαλεῖσθε· Τάχυνον ὁ Οἰκτίρμων, καὶ σπεῦσον ὡς ἐλεήμων, εἰς τὴν βοήθειαν ἡμῶν,</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:700;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\"> )τι δύνασαι βουλόμενος.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ν</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">έον ἐπὶ γῆς, παιδίον γνωρίζεται, ὁ ὢν σὺν Πατρὶ ἀεὶ καὶ Πνεύματι, σπαργανοῦται δέ, ὁ τὴν γῆν σπαργανώσας ὁμίχλῃ σαφῶς, καὶ ἐν φάτνῃ τῶν ἀλόγων ἀνακέκλιται· τούτου νῦν προεορτάσωμεν, γεγηθότες τὴν ἄσπορον γέννησιν.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -11040,14 +11040,14 @@
     "modeChangePhysicalNote": "Pa",
     "modeChangeScale": "Diatonic",
     "modeChangeBpm": 120,
-    "height": 174,
+    "height": 140,
     "marginTop": 0,
     "marginBottom": 0,
     "id": 1479
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ὁ Οἶκος</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Κοντάκιον. Ἦχος β΄. Αὐτόμελον.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -11062,6 +11062,36 @@
    },
    {
     "elementType": "RichTextBox",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Χ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ειρόγραφον εἰκόνα μὴ σεβασθέντες, ἀλλ’ ἀγράφῳ οὐσίᾳ θωρακισθέντες τρισμακάριοι, ἐν τῷ σκάμματι τοῦ πυρὸς ἐδοξάσθητε, ἐν μέσῳ δὲ φλογὸς ἀνυποστάτου ἱστάμενοι, Θεὸν ἐπεκαλεῖσθε· Τάχυνον ὁ Οἰκτίρμων, καὶ σπεῦσον ὡς ἐλεήμων, εἰς τὴν βοήθειαν ἡμῶν,</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:700;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\"> )τι δύνασαι βουλόμενος.</span></span></p>",
+    "contentBottom": "",
+    "contentLeft": "",
+    "contentRight": "",
+    "contentCenter": "",
+    "modeChangePhysicalNote": "Pa",
+    "modeChangeScale": "Diatonic",
+    "modeChangeBpm": 120,
+    "height": 174,
+    "marginTop": 0,
+    "marginBottom": 0,
+    "id": 1481
+   },
+   {
+    "elementType": "RichTextBox",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ὁ Οἶκος</span></span></p>",
+    "contentBottom": "",
+    "contentLeft": "",
+    "contentRight": "",
+    "contentCenter": "",
+    "modeChangePhysicalNote": "Pa",
+    "modeChangeScale": "Diatonic",
+    "modeChangeBpm": 120,
+    "height": 38,
+    "marginTop": 0,
+    "marginBottom": 0,
+    "id": 1482
+   },
+   {
+    "elementType": "RichTextBox",
     "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἔ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">κτεινόν σου τὴν χεῖρα, ·ς πάλαι ἔλαβον πεῖραν Αἰγύπτιοι πολεμοῦντες, καὶ ἑβραῖοι πολεμούμενοι· μὴ καταλίπῃς ἡμᾶς, καὶ καταπίῃ ἡμᾶς ὁ θάνατος, ὁ διψῶν ἡμᾶς, καὶ Σατᾶν ὁ μισῶν ἡμᾶς· ἀλλ’ ἔγγισον ἡμῖν, καὶ φεῖσαι τῶν ψυχῶν ἡμῶν, ὡς ἐφείσω ποτὲ τῶν Παίδων σου τῶν ἐν Βαβυλῶνι, ἀπαύστως ἀνυμνούντων σε καὶ βληθέντων ὑπὲρ σοῦ εἰς τὴν κάμινον, καὶ ἐκ ταύτης κραυγαζόντων σοι. Τάχυνον ὁ οἰκτίρμων, καὶ σπεῦσον ὡς ἐλεήμων εἰς τὴν βοήθειαν ἡμῶν,</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:700;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\"> )τι δύνασαι βουλόμενος.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
@@ -11073,11 +11103,11 @@
     "height": 276,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 1481
+    "id": 1483
    },
    {
     "elementType": "Empty",
-    "id": 1482
+    "id": 1484
    }
   ],
   "lyrics": {

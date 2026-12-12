@@ -58,7 +58,7 @@
   "martyriaDefaultStrokeWidth": 0,
   "tempoDefaultColor": "#000000",
   "tempoDefaultStrokeWidth": 0,
-  "dropCapDefaultFontFamily": "Athonite",
+  "dropCapDefaultFontFamily": "MgAgiaSofiaFixedSlav",
   "dropCapDefaultFontSize": 60,
   "dropCapDefaultFontWeight": "400",
   "dropCapDefaultFontStyle": "normal",
@@ -458,7 +458,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα Πατρί, καὶ Υἱῷ, καὶ ἁγίῳ Πνεύματι. Καὶ νῦν, καὶ ἀεί, καὶ εἰς τοὺς αἰῶνας τῶν αἰώνων. Ἀμήν.</span></span></p>",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα Πατρί, καὶ Υἱῷ, καὶ ἁγίῳ Πνεύματι. Καὶ νῦν, καὶ ἀεί, καὶ εἰς τοὺς αἰῶνας τῶν αἰώνων. Ἀμήν.</span></span><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\"> Π</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">άτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς, ἁγιασθήτω τὸ ὄνομά σου· ἐλθέτω ἡ βασιλεία σου· γενηθήτω τὸ θέλημά σου, ὡς ἐν οὐρανῷ, καὶ ἐπὶ τῆς γῆς. Τὸν ἄρτον ἡμῶν τὸν ἐπιούσιον δὸς ἡμῖν σήμερον. Καὶ ἄφες ἡμῖν τὰ ὀφειλήματα ἡμῶν, ὡς καὶ ἡμεῖς ἀφίεμεν τοῖς ὀφειλέταις ἡμῶν. Καὶ μὴ εἰσενέγκῃς ἡμᾶς εἰς πειρασμόν, ἀλλὰ ῥῦσαι ἡμᾶς ἀπὸ τοῦ πονηροῦ.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -466,25 +466,10 @@
     "modeChangePhysicalNote": "Pa",
     "modeChangeScale": "Diatonic",
     "modeChangeBpm": 120,
-    "height": 72,
+    "height": 242,
     "marginTop": 0,
     "marginBottom": 0,
     "id": 14
-   },
-   {
-    "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Π</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">άτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς, ἁγιασθήτω τὸ ὄνομά σου· ἐλθέτω ἡ βασιλεία σου· γενηθήτω τὸ θέλημά σου, ὡς ἐν οὐρανῷ, καὶ ἐπὶ τῆς γῆς. Τὸν ἄρτον ἡμῶν τὸν ἐπιούσιον δὸς ἡμῖν σήμερον. Καὶ ἄφες ἡμῖν τὰ ὀφειλήματα ἡμῶν, ὡς καὶ ἡμεῖς ἀφίεμεν τοῖς ὀφειλέταις ἡμῶν. Καὶ μὴ εἰσενέγκῃς ἡμᾶς εἰς πειρασμόν, ἀλλὰ ῥῦσαι ἡμᾶς ἀπὸ τοῦ πονηροῦ.</span></span></p>",
-    "contentBottom": "",
-    "contentLeft": "",
-    "contentRight": "",
-    "contentCenter": "",
-    "modeChangePhysicalNote": "Pa",
-    "modeChangeScale": "Diatonic",
-    "modeChangeBpm": 120,
-    "height": 208,
-    "marginTop": 0,
-    "marginBottom": 0,
-    "id": 15
    },
    {
     "elementType": "RichTextBox",
@@ -499,7 +484,7 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 16
+    "id": 15
    },
    {
     "elementType": "RichTextBox",
@@ -514,7 +499,7 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 17
+    "id": 16
    },
    {
     "elementType": "RichTextBox",
@@ -529,7 +514,7 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 18
+    "id": 17
    },
    {
     "elementType": "RichTextBox",
@@ -544,7 +529,7 @@
     "height": 106,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 19
+    "id": 18
    },
    {
     "elementType": "RichTextBox",
@@ -559,7 +544,7 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 20
+    "id": 19
    },
    {
     "elementType": "RichTextBox",
@@ -574,7 +559,7 @@
     "height": 174,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 21
+    "id": 20
    },
    {
     "elementType": "RichTextBox",
@@ -589,7 +574,7 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 22
+    "id": 21
    },
    {
     "elementType": "RichTextBox",
@@ -604,7 +589,7 @@
     "height": 140,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 23
+    "id": 22
    },
    {
     "elementType": "RichTextBox",
@@ -619,52 +604,22 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
+    "id": 23
+   },
+   {
+    "elementType": "RichTextBox",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἐλέησον ἡμᾶς, ὁ Θεός... Ἔτι δεόμεθα ὑπὲρ τῶν εὐσεβῶν... Ἔτι δεόμεθα ὑπὲρ τοῦ Ἀρχιεπισκόπου...</span></span></p>",
+    "contentBottom": "",
+    "contentLeft": "",
+    "contentRight": "",
+    "contentCenter": "",
+    "modeChangePhysicalNote": "Pa",
+    "modeChangeScale": "Diatonic",
+    "modeChangeBpm": 120,
+    "height": 72,
+    "marginTop": 0,
+    "marginBottom": 0,
     "id": 24
-   },
-   {
-    "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἐλέησον ἡμᾶς, ὁ Θεός...</span></span></p>",
-    "contentBottom": "",
-    "contentLeft": "",
-    "contentRight": "",
-    "contentCenter": "",
-    "modeChangePhysicalNote": "Pa",
-    "modeChangeScale": "Diatonic",
-    "modeChangeBpm": 120,
-    "height": 38,
-    "marginTop": 0,
-    "marginBottom": 0,
-    "id": 25
-   },
-   {
-    "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἔτι δεόμεθα ὑπὲρ τῶν εὐσεβῶν...</span></span></p>",
-    "contentBottom": "",
-    "contentLeft": "",
-    "contentRight": "",
-    "contentCenter": "",
-    "modeChangePhysicalNote": "Pa",
-    "modeChangeScale": "Diatonic",
-    "modeChangeBpm": 120,
-    "height": 38,
-    "marginTop": 0,
-    "marginBottom": 0,
-    "id": 26
-   },
-   {
-    "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἔτι δεόμεθα ὑπὲρ τοῦ Ἀρχιεπισκόπου...</span></span></p>",
-    "contentBottom": "",
-    "contentLeft": "",
-    "contentRight": "",
-    "contentCenter": "",
-    "modeChangePhysicalNote": "Pa",
-    "modeChangeScale": "Diatonic",
-    "modeChangeBpm": 120,
-    "height": 38,
-    "marginTop": 0,
-    "marginBottom": 0,
-    "id": 27
    },
    {
     "elementType": "RichTextBox",
@@ -679,7 +634,7 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 28
+    "id": 25
    },
    {
     "elementType": "RichTextBox",
@@ -694,7 +649,7 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 29
+    "id": 26
    },
    {
     "elementType": "RichTextBox",
@@ -709,7 +664,7 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 30
+    "id": 27
    },
    {
     "elementType": "RichTextBox",
@@ -724,7 +679,7 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 31
+    "id": 28
    },
    {
     "elementType": "RichTextBox",
@@ -739,7 +694,7 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 32
+    "id": 29
    },
    {
     "elementType": "RichTextBox",
@@ -754,7 +709,7 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 33
+    "id": 30
    },
    {
     "elementType": "RichTextBox",
@@ -769,7 +724,7 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 34
+    "id": 31
    },
    {
     "elementType": "RichTextBox",
@@ -784,7 +739,7 @@
     "height": 72,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 35
+    "id": 32
    },
    {
     "elementType": "RichTextBox",
@@ -799,7 +754,7 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 36
+    "id": 33
    },
    {
     "elementType": "RichTextBox",
@@ -814,7 +769,7 @@
     "height": 72,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 37
+    "id": 34
    },
    {
     "elementType": "RichTextBox",
@@ -829,7 +784,7 @@
     "height": 72,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 38
+    "id": 35
    },
    {
     "elementType": "RichTextBox",
@@ -844,7 +799,7 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 39
+    "id": 36
    },
    {
     "elementType": "RichTextBox",
@@ -859,7 +814,7 @@
     "height": 344,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 40
+    "id": 37
    },
    {
     "elementType": "RichTextBox",
@@ -874,7 +829,7 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 41
+    "id": 38
    },
    {
     "elementType": "RichTextBox",
@@ -889,7 +844,7 @@
     "height": 72,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 42
+    "id": 39
    },
    {
     "elementType": "RichTextBox",
@@ -904,7 +859,7 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 43
+    "id": 40
    },
    {
     "elementType": "RichTextBox",
@@ -919,7 +874,7 @@
     "height": 1024,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 44
+    "id": 41
    },
    {
     "elementType": "RichTextBox",
@@ -934,7 +889,7 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 45
+    "id": 42
    },
    {
     "elementType": "RichTextBox",
@@ -949,7 +904,7 @@
     "height": 72,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 46
+    "id": 43
    },
    {
     "elementType": "RichTextBox",
@@ -964,7 +919,7 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 47
+    "id": 44
    },
    {
     "elementType": "RichTextBox",
@@ -979,7 +934,7 @@
     "height": 514,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 48
+    "id": 45
    },
    {
     "elementType": "RichTextBox",
@@ -994,7 +949,7 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 49
+    "id": 46
    },
    {
     "elementType": "RichTextBox",
@@ -1007,6 +962,51 @@
     "modeChangeScale": "Diatonic",
     "modeChangeBpm": 120,
     "height": 106,
+    "marginTop": 0,
+    "marginBottom": 0,
+    "id": 47
+   },
+   {
+    "elementType": "RichTextBox",
+    "content": "<p style=\"text-align:justify;\"><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα Πατρί, καὶ Υἱῷ, καὶ ἁγίῳ Πνεύματι. Καὶ νῦν, καὶ ἀεί, καὶ εἰς τοὺς αἰῶνας τῶν αἰώνων. Ἀμήν.</span></span></p>",
+    "contentBottom": "",
+    "contentLeft": "",
+    "contentRight": "",
+    "contentCenter": "",
+    "modeChangePhysicalNote": "Pa",
+    "modeChangeScale": "Diatonic",
+    "modeChangeBpm": 120,
+    "height": 72,
+    "marginTop": 0,
+    "marginBottom": 0,
+    "id": 48
+   },
+   {
+    "elementType": "RichTextBox",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἀλληλούια</span></span><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\"> (γ΄)</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">, Δόξα σοι ὁ Θεός.</span></span></p>",
+    "contentBottom": "",
+    "contentLeft": "",
+    "contentRight": "",
+    "contentCenter": "",
+    "modeChangePhysicalNote": "Pa",
+    "modeChangeScale": "Diatonic",
+    "modeChangeBpm": 120,
+    "height": 38,
+    "marginTop": 0,
+    "marginBottom": 0,
+    "id": 49
+   },
+   {
+    "elementType": "RichTextBox",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Κύριε, ἐλέησον</span></span><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\"> (γ΄).</span></span></p>",
+    "contentBottom": "",
+    "contentLeft": "",
+    "contentRight": "",
+    "contentCenter": "",
+    "modeChangePhysicalNote": "Pa",
+    "modeChangeScale": "Diatonic",
+    "modeChangeBpm": 120,
+    "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
     "id": 50
@@ -1028,7 +1028,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἀλληλούια</span></span><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\"> (γ΄)</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">, Δόξα σοι ὁ Θεός.</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ΨΑΛΜΟΣ ΠΖ΄</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -1043,51 +1043,6 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Κύριε, ἐλέησον</span></span><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\"> (γ΄).</span></span></p>",
-    "contentBottom": "",
-    "contentLeft": "",
-    "contentRight": "",
-    "contentCenter": "",
-    "modeChangePhysicalNote": "Pa",
-    "modeChangeScale": "Diatonic",
-    "modeChangeBpm": 120,
-    "height": 38,
-    "marginTop": 0,
-    "marginBottom": 0,
-    "id": 53
-   },
-   {
-    "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Δόξα Πατρί, καὶ Υἱῷ, καὶ ἁγίῳ Πνεύματι. Καὶ νῦν, καὶ ἀεί, καὶ εἰς τοὺς αἰῶνας τῶν αἰώνων. Ἀμήν.</span></span></p>",
-    "contentBottom": "",
-    "contentLeft": "",
-    "contentRight": "",
-    "contentCenter": "",
-    "modeChangePhysicalNote": "Pa",
-    "modeChangeScale": "Diatonic",
-    "modeChangeBpm": 120,
-    "height": 72,
-    "marginTop": 0,
-    "marginBottom": 0,
-    "id": 54
-   },
-   {
-    "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ΨΑΛΜΟΣ ΠΖ΄</span></span></p>",
-    "contentBottom": "",
-    "contentLeft": "",
-    "contentRight": "",
-    "contentCenter": "",
-    "modeChangePhysicalNote": "Pa",
-    "modeChangeScale": "Diatonic",
-    "modeChangeBpm": 120,
-    "height": 38,
-    "marginTop": 0,
-    "marginBottom": 0,
-    "id": 55
-   },
-   {
-    "elementType": "RichTextBox",
     "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Κ</span></span><span style=\"color:#000000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">ύριε, ὁ Θεὸς τῆς σωτηρίας μου, ἡμέρας ἐκέκραξα καὶ ἐν νυκτὶ ἐναντίον σου. Εἰσελθέτω ἐνώπιόν σου ἡ προσευχή μου, κλῖνον τὸ οὖς σου εἰς τὴν δέησίν μου. Ὅτι ἐπλήσθη κακῶν ἡ ψυχή μου, καὶ ἡ ζωή μου τῷ ᾅδῃ ἤγγισε. Προσελογίσθην μετὰ τῶν καταβαινόντων εἰς λάκκον· ἐγενήθην ὡσεὶ ἄνθρωπος ἀβοήθητος, ἐν νεκροῖς ἐλεύθερος. Ὡσεὶ τραυματίαι καθεύδοντες ἐν τάφῳ, ὧν οὐκ ἐμνήσθης ἔτι, καὶ αὐτοὶ ἐκ τῆς χειρός σου ἀπώσθησαν. Ἔθεντο με ἐν λάκκῳ κατωτάτῳ, ἐν σκοτεινοῖς καὶ σκιᾷ θανάτου. Ἐπ’ ἐμὲ ἐπεστηρίχθη ὁ θυμός σου, καὶ πάντας τοὺς μετεωρισμούς σου ἐπήγαγες ἐπ’ ἐμέ. Ἐμάκρυνας τοὺς γνωστούς μου ἀπ’ ἐμοῦ· ἔθεντό με βδέλυγμα ἑαυτοῖς. Παρεδόθην καὶ οὐκ ἐξεπορευόμην· οἱ ὀφθαλμοί μου ἠσθένησαν ἀπὸ πτωχείας. Ἐκέκραξα πρὸς σέ, Κύριε, ὅλην τὴν ἡμέραν, διεπέτασα πρὸς σὲ τὰς χεῖράς μου. Μὴ τοῖς νεκροῖς ποιήσεις θαυμάσια; ἢ ἰατροὶ ἀναστήσουσι, καὶ ἐξομολογήσονταί σοι; Μὴ διηγήσεταί τις ἐν τῷ τάφῳ τὸ ἔλεός σου, καὶ τὴν ἀλήθειάν σου ἐν τῇ ἀπωλείᾳ; Μὴ γνωσθήσεται ἐν τῷ σκότει τὰ θαυμάσιά σου, καὶ ἡ δικαιοσύνη σου ἐν γῇ ἐπιλελησμένῃ; Κἀγὼ πρὸς σέ, Κύριε, ἐκέκραξα, καὶ τὸ πρωΐ ἡ προσευχή μου προφθάσει σε. Ἵνα τί, Κύριε, ἀπωθεῖς τὴν ψυχήν μου, ἀποστρέφεις τὸ πρόσωπόν σου ἀπ’ ἐμοῦ; Πτωχός εἰμι ἐγώ, καὶ ἐν κόποις ἐκ νεότητός μου· ὑψωθεὶς δὲ ἐταπεινώθην καὶ ἐξηπορήθην. Ἐπ’ ἐμὲ διῆλθον αἱ ὀργαί σου, οἱ φοβερισμοί σου ἐξετάραξάν με. Ἐκύκλωσάν με ὡσεὶ ὕδωρ, ὅλην τὴν ἡμέραν περιέσχον με ἅμα. Ἐμάκρυνας ἀπ’ ἐμοῦ φίλον καὶ πλησίον, καὶ τοὺς γνωστούς μου ἀπὸ ταλαιπωρίας.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
@@ -1099,7 +1054,7 @@
     "height": 820,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 56
+    "id": 53
    },
    {
     "elementType": "RichTextBox",
@@ -1114,7 +1069,7 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 57
+    "id": 54
    },
    {
     "elementType": "RichTextBox",
@@ -1129,7 +1084,7 @@
     "height": 106,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 58
+    "id": 55
    },
    {
     "elementType": "RichTextBox",
@@ -1144,7 +1099,7 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 59
+    "id": 56
    },
    {
     "elementType": "RichTextBox",
@@ -1159,7 +1114,7 @@
     "height": 1024,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 60
+    "id": 57
    },
    {
     "elementType": "RichTextBox",
@@ -1174,7 +1129,7 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 61
+    "id": 58
    },
    {
     "elementType": "RichTextBox",
@@ -1189,7 +1144,7 @@
     "height": 72,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 62
+    "id": 59
    },
    {
     "elementType": "RichTextBox",
@@ -1204,7 +1159,7 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 63
+    "id": 60
    },
    {
     "elementType": "RichTextBox",
@@ -1219,7 +1174,7 @@
     "height": 684,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 64
+    "id": 61
    },
    {
     "elementType": "RichTextBox",
@@ -1234,7 +1189,7 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 65
+    "id": 62
    },
    {
     "elementType": "RichTextBox",
@@ -1249,7 +1204,7 @@
     "height": 72,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 66
+    "id": 63
    },
    {
     "elementType": "RichTextBox",
@@ -1264,7 +1219,7 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 67
+    "id": 64
    },
    {
     "elementType": "RichTextBox",
@@ -1279,7 +1234,7 @@
     "height": 72,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 68
+    "id": 65
    },
    {
     "elementType": "RichTextBox",
@@ -1294,7 +1249,7 @@
     "height": 72,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 69
+    "id": 66
    },
    {
     "elementType": "RichTextBox",
@@ -1309,7 +1264,7 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 70
+    "id": 67
    },
    {
     "elementType": "RichTextBox",
@@ -1324,11 +1279,11 @@
     "height": 38,
     "marginTop": 0,
     "marginBottom": 0,
-    "id": 71
+    "id": 68
    },
    {
     "elementType": "Empty",
-    "id": 72
+    "id": 69
    }
   ],
   "lyrics": {

@@ -58,7 +58,7 @@
   "martyriaDefaultStrokeWidth": 0,
   "tempoDefaultColor": "#000000",
   "tempoDefaultStrokeWidth": 0,
-  "dropCapDefaultFontFamily": "Athonite",
+  "dropCapDefaultFontFamily": "MgAgiaSofiaFixedSlav",
   "dropCapDefaultFontSize": 60,
   "dropCapDefaultFontWeight": "400",
   "dropCapDefaultFontStyle": "normal",
@@ -304,7 +304,7 @@
    {
     "elementType": "DropCap",
     "content": "Ε",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -775,7 +775,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Μετὰ τὴν ὀπισθάμβωνον εὐχήν.</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Μετὰ τὴν ὀπισθάμβωνον εὐχήν.</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -816,7 +816,7 @@
    {
     "elementType": "DropCap",
     "content": "Ε",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -1122,7 +1122,7 @@
    {
     "elementType": "DropCap",
     "content": "Ε",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -1433,7 +1433,7 @@
    {
     "elementType": "DropCap",
     "content": "Τ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -1694,7 +1694,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Κατὰ τὴν ἀπόλυσιν</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Κατὰ τὴν ἀπόλυσιν</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -1735,7 +1735,7 @@
    {
     "elementType": "DropCap",
     "content": "Τ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -1974,7 +1974,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἕτερον Θρ. Στανίτσα</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἕτερον Θρ. Στανίτσα</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -2015,7 +2015,7 @@
    {
     "elementType": "DropCap",
     "content": "Τ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -2487,7 +2487,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἐπὶ χοροστασίας Ἀρχιερέως</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἐπὶ χοροστασίας Ἀρχιερέως</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -2528,7 +2528,7 @@
    {
     "elementType": "DropCap",
     "content": "Τ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -2547,7 +2547,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Ison",
-    "lyrics": "∆ε",
+    "lyrics": "Δε",
     "id": 298
    },
    {
@@ -2726,7 +2726,7 @@
     "vareia": true,
     "measureBarLeft": "MeasureBarRight",
     "ison": "Ison.Unison",
-    "lyrics": "∆ε",
+    "lyrics": "Δε",
     "id": 323
    },
    {
@@ -2805,7 +2805,7 @@
     "vareia": true,
     "measureBarLeft": "MeasureBarRight",
     "ison": "Ison.Unison",
-    "lyrics": "∆ε",
+    "lyrics": "Δε",
     "id": 334
    },
    {
@@ -2879,7 +2879,7 @@
     "quantitativeNeume": "OligonPlusKentimaBelow",
     "vocalExpressionNeume": "Psifiston",
     "measureBarLeft": "MeasureBarRight",
-    "lyrics": "∆ε",
+    "lyrics": "Δε",
     "id": 345
    },
    {
@@ -2945,7 +2945,7 @@
    },
    {
     "elementType": "RichTextBox",
-    "content": "<p style=\"text-align:justify;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἕτερον Θρ. Στανίτσα</span></span></p>",
+    "content": "<p style=\"text-align:center;\"><span style=\"color:#ff0000;font-size:15pt;\"><span style=\"background-color:transparent;font-family:'GFS Didot',serif;font-style:normal;font-variant:normal;font-weight:400;text-decoration:none;vertical-align:baseline;white-space:pre-wrap;\">Ἕτερον Θρ. Στανίτσα</span></span></p>",
     "contentBottom": "",
     "contentLeft": "",
     "contentRight": "",
@@ -2986,7 +2986,7 @@
    {
     "elementType": "DropCap",
     "content": "Τ",
-    "fontFamily": "Athonite",
+    "fontFamily": "MgAgiaSofiaFixedSlav",
     "fontSize": 80,
     "fontSubfamily": "Regular",
     "strokeWidth": 0,
@@ -3006,7 +3006,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
     "ison": "Ison.Thi",
-    "lyrics": "∆ε",
+    "lyrics": "Δε",
     "id": 358
    },
    {
@@ -3212,7 +3212,7 @@
     "vareia": true,
     "measureBarLeft": "MeasureBarRight",
     "ison": "Ison.Unison",
-    "lyrics": "∆ε",
+    "lyrics": "Δε",
     "id": 388
    },
    {
@@ -3294,7 +3294,7 @@
     "vareia": true,
     "measureBarLeft": "MeasureBarRight",
     "ison": "Ison.Unison",
-    "lyrics": "∆ε",
+    "lyrics": "Δε",
     "id": 400
    },
    {
@@ -3393,7 +3393,7 @@
     "vocalExpressionNeume": "Psifiston",
     "measureBarLeft": "MeasureBarRight",
     "ison": "Ison.Vou",
-    "lyrics": "∆ε",
+    "lyrics": "Δε",
     "id": 415
    },
    {
