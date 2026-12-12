@@ -3298,7 +3298,7 @@
    },
    {
     "elementType": "Martyria",
-    "auto": true,
+    "auto": false,
     "note": "Pa",
     "rootSign": "Alpha",
     "scale": "Diatonic",

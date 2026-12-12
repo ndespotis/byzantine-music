@@ -9010,10 +9010,10 @@
    },
    {
     "elementType": "Martyria",
-    "auto": true,
-    "note": "Pa",
+    "auto": false,
+    "note": "Thi",
     "rootSign": "Alpha",
-    "scale": "Diatonic",
+    "scale": "SoftChromatic",
     "alignRight": true,
     "id": 1256
    },
