@@ -3242,7 +3242,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "PetastiPlusOligon",
-    "fthora": "Enharmonic_Top",
+    "accidental": "Flat_4_Right",
     "lyrics": "πλου",
     "id": 422
    },

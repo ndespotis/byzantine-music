@@ -649,7 +649,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Hyporoe",
-    "fthora": "Enharmonic_Bottom",
+    "accidental": "Flat_6_Right",
     "gorgonNeume": "Gorgon_Top",
     "lyrics": "η",
     "id": 52
