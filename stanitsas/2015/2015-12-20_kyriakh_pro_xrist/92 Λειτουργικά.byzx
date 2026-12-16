@@ -650,6 +650,8 @@
     "elementType": "Note",
     "quantitativeNeume": "Hyporoe",
     "accidental": "Flat_6_Right",
+    "accidentalOffsetX": -0.25,
+    "accidentalOffsetY": 0.85,
     "gorgonNeume": "Gorgon_Top",
     "lyrics": "η",
     "id": 52
