@@ -3779,7 +3779,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
-    "accidental": "Flat_2_Right",
+    "accidental": "Sharp_4_Left",
     "lyrics": "ταις",
     "id": 497
    },
@@ -9903,7 +9903,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
-    "accidental": "Flat_2_Right",
+    "accidental": "Sharp_4_Left",
     "lyrics": "ται",
     "id": 1382
    },
@@ -10373,7 +10373,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "OligonPlusApostrophosPlusKentemata",
-    "accidental": "Flat_2_Right",
+    "accidental": "Sharp_4_Left",
     "gorgonNeume": "Gorgon_Top",
     "lyrics": "α",
     "id": 1448
@@ -11889,7 +11889,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
-    "accidental": "Flat_2_Right",
+    "accidental": "Sharp_4_Left",
     "measureBarLeft": "MeasureBarRight",
     "lyrics": "ε",
     "id": 1672
