@@ -2896,7 +2896,7 @@
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
     "gorgonNeume": "Gorgon_Top",
-    "accidental": "Flat_2_Right",
+    "accidental": "Sharp_4_Left",
     "timeNeume": "Hapli",
     "lyrics": "α",
     "id": 379
@@ -5124,7 +5124,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
-    "accidental": "Flat_2_Right",
+    "accidental": "Sharp_4_Left",
     "timeNeume": "Klasma_Top",
     "lyrics": "α",
     "id": 702

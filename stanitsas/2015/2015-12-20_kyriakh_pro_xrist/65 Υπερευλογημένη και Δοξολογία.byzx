@@ -4925,7 +4925,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Oligon",
-    "accidental": "Flat_2_Right",
+    "accidental": "Sharp_4_Left",
     "tie": "YfenAbove",
     "timeNeume": "Dipli",
     "measureBarLeft": "MeasureBarTopAbove",
