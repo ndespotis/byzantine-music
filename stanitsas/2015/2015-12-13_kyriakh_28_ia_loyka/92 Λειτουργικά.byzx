@@ -2104,7 +2104,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Kentemata",
-    "accidental": "Flat_2_Right",
+    "accidental": "Sharp_4_Left",
     "lyrics": "υι",
     "id": 248
    },
@@ -2451,7 +2451,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
-    "accidental": "Flat_2_Right",
+    "accidental": "Sharp_4_Left",
     "lyrics": "ι",
     "lineBreak": true,
     "id": 299
@@ -2669,7 +2669,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
-    "accidental": "Flat_2_Right",
+    "accidental": "Sharp_4_Left",
     "lyrics": "ε",
     "id": 329
    },
@@ -2711,7 +2711,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
-    "accidental": "Flat_2_Right",
+    "accidental": "Sharp_4_Left",
     "lyrics": "ε",
     "id": 335
    },
@@ -3098,7 +3098,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
-    "accidental": "Flat_2_Right",
+    "accidental": "Sharp_4_Left",
     "lyrics": "αι",
     "id": 389
    },
@@ -4482,7 +4482,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
-    "accidental": "Flat_2_Right",
+    "accidental": "Sharp_4_Left",
     "lyrics": "ο",
     "id": 588
    },
@@ -4530,7 +4530,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
-    "accidental": "Flat_2_Right",
+    "accidental": "Sharp_4_Left",
     "lyrics": "η",
     "id": 595
    },
@@ -5154,7 +5154,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Apostrophos",
-    "accidental": "Flat_2_Right",
+    "accidental": "Sharp_4_Left",
     "lyrics": "η",
     "id": 685
    },
@@ -5773,7 +5773,7 @@
    {
     "elementType": "Note",
     "quantitativeNeume": "Kentemata",
-    "accidental": "Flat_2_Right",
+    "accidental": "Sharp_4_Left",
     "lyrics": "ε",
     "id": 775
    },
